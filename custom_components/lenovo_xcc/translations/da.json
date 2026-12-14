@@ -1,0 +1,241 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Forbind til XCC",
+        "description": "Brug en konto med rollen Operator. Konti med læseadgang kan ikke styre serveren.",
+        "data": {
+          "host": "IP-adresse eller værtsnavn",
+          "username": "Brugernavn",
+          "password": "Adgangskode",
+          "verify_ssl": "Kontrollér SSL-certifikat",
+          "language": "Sprog på enhedens navne"
+        },
+        "data_description": {
+          "verify_ssl": "Lad den være slået fra, hvis XCC bruger sit eget selvsignerede certifikat."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Log ind igen",
+        "description": "XCC accepterer ikke længere loginnet. Adgangskoden kan være udløbet.",
+        "data": {
+          "username": "Brugernavn",
+          "password": "Adgangskode"
+        }
+      },
+      "reconfigure": {
+        "title": "Ret forbindelsen",
+        "description": "Lad adgangskoden stå tom for at beholde den nuværende.",
+        "data": {
+          "host": "IP-adresse eller værtsnavn",
+          "username": "Brugernavn",
+          "password": "Adgangskode",
+          "verify_ssl": "Kontrollér SSL-certifikat",
+          "language": "Sprog på enhedens navne"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Kan ikke forbinde til XCC.",
+      "invalid_auth": "Brugernavn eller adgangskode er forkert, eller kontoen er låst.",
+      "password_change_required": "Kontoen skal skifte adgangskode først. Log ind på XCC's webside én gang, og vælg en ny."
+    },
+    "abort": {
+      "already_configured": "Denne server er allerede sat op.",
+      "reauth_successful": "Loginnet er opdateret.",
+      "reconfigure_successful": "Forbindelsen er opdateret.",
+      "unique_id_mismatch": "Det er en anden server."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Indstillinger",
+        "data": {
+          "scan_interval": "Opdateringsinterval"
+        },
+        "data_description": {
+          "scan_interval": "Hvor tit strøm, temperaturer og hændelser læses. Diske og RAM læses hvert 15. minut."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "power": {
+        "name": "Strømforbrug"
+      },
+      "cpu_power": {
+        "name": "CPU-strømforbrug"
+      },
+      "memory_power": {
+        "name": "RAM-strømforbrug"
+      },
+      "energy": {
+        "name": "Energiforbrug"
+      },
+      "system_status": {
+        "name": "Systemstatus"
+      },
+      "power_on_hours": {
+        "name": "Tændt tid"
+      },
+      "reboots": {
+        "name": "Genstarter"
+      },
+      "active_events": {
+        "name": "Aktive hændelser"
+      },
+      "last_event": {
+        "name": "Seneste hændelse"
+      },
+      "firmware_xcc": {
+        "name": "XCC-firmware"
+      },
+      "firmware_uefi": {
+        "name": "UEFI-firmware"
+      },
+      "firmware_lxpm": {
+        "name": "LXPM-firmware"
+      },
+      "password_expires": {
+        "name": "XCC-adgangskode udløber"
+      },
+      "temperature": {
+        "name": "{part} temperatur"
+      },
+      "ambient_temperature": {
+        "name": "Indsugningstemperatur"
+      },
+      "cpu_temperature": {
+        "name": "CPU {part} temperatur"
+      },
+      "drive_temperature": {
+        "name": "Disk {part} temperatur"
+      },
+      "throttle_distance": {
+        "name": "CPU {part} afstand til nedklokning"
+      },
+      "fan": {
+        "name": "Blæser {part} hastighed"
+      },
+      "voltage": {
+        "name": "Bundkort {part} spænding"
+      },
+      "battery_voltage": {
+        "name": "CMOS-batteri spænding"
+      },
+      "psu_input_power": {
+        "name": "Strømforsyning {part} effekt ind"
+      },
+      "psu_output_power": {
+        "name": "Strømforsyning {part} effekt ud"
+      },
+      "psu_input_voltage": {
+        "name": "Strømforsyning {part} netspænding"
+      },
+      "psu_efficiency": {
+        "name": "Strømforsyning {part} virkningsgrad"
+      },
+      "drive_life": {
+        "name": "Disk {part} levetid tilbage"
+      },
+      "port_speed": {
+        "name": "Netport {part} hastighed"
+      }
+    },
+    "binary_sensor": {
+      "running": {
+        "name": "Server"
+      },
+      "problem": {
+        "name": "Hardware"
+      },
+      "psu_redundancy": {
+        "name": "Strømforsyning redundans"
+      },
+      "psu": {
+        "name": "Strømforsyning {part}"
+      },
+      "fan": {
+        "name": "Blæser {part}"
+      },
+      "drive": {
+        "name": "Disk {part}"
+      },
+      "memory": {
+        "name": "RAM-blok {part}"
+      },
+      "processors": {
+        "name": "CPU {part}"
+      },
+      "storage": {
+        "name": "Diskcontroller {part}"
+      },
+      "port_link": {
+        "name": "Netport {part}"
+      }
+    },
+    "button": {
+      "restart": {
+        "name": "Genstart"
+      },
+      "force_off": {
+        "name": "Tvungen slukning"
+      },
+      "force_restart": {
+        "name": "Tvungen genstart"
+      },
+      "nmi": {
+        "name": "Send NMI"
+      },
+      "ac_power_cycle": {
+        "name": "Afbryd og genetabler strøm"
+      },
+      "restart_controller": {
+        "name": "Genstart XCC"
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "Tænd/sluk"
+      }
+    },
+    "select": {
+      "identify_led": {
+        "name": "Lokaliseringslys",
+        "state": {
+          "off": "Slukket",
+          "on": "Tændt",
+          "blinking": "Blinker"
+        }
+      },
+      "next_boot": {
+        "name": "Næste opstart",
+        "state": {
+          "normal": "Normal",
+          "network": "Netværk (PXE)",
+          "cd": "CD/DVD",
+          "usb": "USB",
+          "disk": "Disk",
+          "uefi_setup": "UEFI-opsætning",
+          "diagnostics": "Diagnostik"
+        }
+      }
+    },
+    "event": {
+      "log": {
+        "name": "Hændelseslog",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "info": "Info",
+              "warning": "Advarsel",
+              "critical": "Kritisk"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2687 @@
+{
+ "/redfish/v1/AccountService/Accounts": {
+  "@odata.context": "/redfish/v1/$metadata#ManagerAccountCollection.ManagerAccountCollection",
+  "Description": "A collection of ManagerAccount resource instances.",
+  "Name": "ManagerAccountCollection",
+  "@odata.type": "#ManagerAccountCollection.ManagerAccountCollection",
+  "@odata.id": "/redfish/v1/AccountService/Accounts",
+  "Members": [
+   {
+    "@odata.id": "/redfish/v1/AccountService/Accounts/2"
+   }
+  ],
+  "Members@odata.count": 2
+ },
+ "/redfish/v1/Managers/1": {
+  "UUID": "11111111-2222-3333-4444-555555555555",
+  "AutoDSTEnabled": false,
+  "Model": "Lenovo XClarity Controller",
+  "SerialInterfaces": {
+   "@odata.id": "/redfish/v1/Managers/1/SerialInterfaces"
+  },
+  "EthernetInterfaces": {
+   "@odata.id": "/redfish/v1/Managers/1/EthernetInterfaces"
+  },
+  "HostInterfaces": {
+   "@odata.id": "/redfish/v1/Managers/1/HostInterfaces"
+  },
+  "DateTimeLocalOffset": "+00:00",
+  "PowerState": "On",
+  "VirtualMedia": {
+   "@odata.id": "/redfish/v1/Managers/1/VirtualMedia"
+  },
+  "@odata.context": "/redfish/v1/$metadata#Manager.Manager",
+  "Oem": {
+   "Lenovo": {
+    "release_name": "whitley_gp_23-5",
+    "Security": {
+     "@odata.id": "/redfish/v1/Managers/1/Oem/Lenovo/Security"
+    },
+    "SsoCertificates": {
+     "@odata.id": "/redfish/v1/Managers/1/Oem/Lenovo/SsoCertificates"
+    },
+    "Watchdogs": {
+     "@odata.id": "/redfish/v1/Managers/1/Oem/Lenovo/Watchdogs"
+    },
+    "Recipients": {
+     "@odata.id": "/redfish/v1/Managers/1/Oem/Lenovo/Recipients"
+    },
+    "ServerProfile": {
+     "@odata.id": "/redfish/v1/Managers/1/Oem/Lenovo/ServerProfile"
+    },
+    "DateTimeService": {
+     "@odata.id": "/redfish/v1/Managers/1/Oem/Lenovo/DateTimeService"
+    },
+    "RemoteMap": {
+     "@odata.id": "/redfish/v1/Managers/1/Oem/Lenovo/RemoteMap"
+    },
+    "Configuration": {
+     "@odata.id": "/redfish/v1/Managers/1/Oem/Lenovo/Configuration"
+    },
+    "FoD": {
+     "@odata.id": "/redfish/v1/Managers/1/Oem/Lenovo/FoD"
+    },
+    "ServiceData": {
+     "@odata.id": "/redfish/v1/Managers/1/Oem/Lenovo/ServiceData"
+    },
+    "OPSettings": {
+     "SSOState": false,
+     "UserInfoUri": "",
+     "ClientID": null,
+     "PubKey": null,
+     "AuthorizationServerUri": null
+    },
+    "RecipientsSettings": {
+     "RetryCount": 5,
+     "RetryInterval": 0.5,
+     "RntryRetryInterval": 0.5
+    },
+    "SecureKeyLifecycleService": {
+     "@odata.id": "/redfish/v1/Managers/1/Oem/Lenovo/SecureKeyLifecycleService"
+    },
+    "TrespassMessage": "",
+    "@odata.type": "#LenovoManager.v1_0_0.LenovoManagerProperties",
+    "RemoteControl": {
+     "@odata.id": "/redfish/v1/Managers/1/Oem/Lenovo/RemoteControl"
+    },
+    "ServiceAdvisor": "/redfish/v1/Managers/1/Oem/Lenovo/ServiceAdvisor",
+    "AgentlessCapabilities": [
+     "RaidLink",
+     "OOB_PCIe",
+     "RaidLinkConfig",
+     "RaidLinkAlert",
+     "OOB_PCIe_Config",
+     "OOB_Option_Firmware_Update",
+     "PreStandardPLDM",
+     "StandardPLDM",
+     "Storlib",
+     "M2"
+    ],
+    "KCSEnabled": true
+   }
+  },
+  "LogServices": {
+   "@odata.id": "/redfish/v1/Systems/1/LogServices"
+  },
+  "Status": {
+   "State": "Enabled"
+  },
+  "ServiceEntryPointUUID": "11111111-2222-3333-4444-555555555555",
+  "Actions": {
+   "#Manager.Reset": {
+    "@Redfish.ActionInfo": "/redfish/v1/Managers/1/ResetActionInfo",
+    "target": "/redfish/v1/Managers/1/Actions/Manager.Reset",
+    "ResetType@Redfish.AllowableValues": [
+     "GracefulRestart",
+     "ForceRestart"
+    ],
+    "title": "Reset"
+   },
+   "#Manager.ResetToDefaults": {
+    "@Redfish.ActionInfo": "/redfish/v1/Managers/1/ResetToDefaultsActionInfo",
+    "target": "/redfish/v1/Managers/1/Actions/Manager.ResetToDefaults",
+    "ResetType@Redfish.AllowableValues": [
+     "ResetAll"
+    ],
+    "title": "ResetToDefaults"
+   }
+  },
+  "SerialConsole": {
+   "ConnectTypesSupported": [
+    "IPMI",
+    "SSH"
+   ],
+   "ServiceEnabled": true,
+   "MaxConcurrentSessions": 2
+  },
+  "GraphicalConsole": {
+   "ConnectTypesSupported": [
+    "KVMIP"
+   ],
+   "ServiceEnabled": true,
+   "MaxConcurrentSessions": 6
+  },
+  "Links": {
+   "SoftwareImages@odata.count": 2,
+   "ManagerForServers@odata.count": 1,
+   "ActiveSoftwareImage": {
+    "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/BMC-Primary"
+   },
+   "SoftwareImages": [
+    {
+     "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/BMC-Primary"
+    },
+    {
+     "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/BMC-Backup"
+    }
+   ],
+   "ManagerForChassis@odata.count": 1,
+   "ManagerForServers": [
+    {
+     "@odata.id": "/redfish/v1/Systems/1"
+    }
+   ],
+   "ManagerForChassis": [
+    {
+     "@odata.id": "/redfish/v1/Chassis/1"
+    }
+   ]
+  },
+  "FirmwareVersion": "TGBT56E 5.11 2025-06-10",
+  "ManagerType": "BMC",
+  "CommandShell": {
+   "ConnectTypesSupported": [
+    "SSH"
+   ],
+   "ServiceEnabled": true,
+   "MaxConcurrentSessions": 2
+  },
+  "Id": "1",
+  "Name": "Manager",
+  "@odata.type": "#Manager.v1_14_0.Manager",
+  "@odata.id": "/redfish/v1/Managers/1",
+  "DateTime": "2026-12-14T06:05:34+00:00",
+  "NetworkProtocol": {
+   "@odata.id": "/redfish/v1/Managers/1/NetworkProtocol"
+  },
+  "Description": "This resource is used to represent a management subsystem for a Redfish implementation."
+ },
+ "/redfish/v1/Systems/1": {
+  "PCIeFunctions": [
+   {
+    "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/ob_3/PCIeFunctions/ob_3.00"
+   },
+   {
+    "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/ob_1/PCIeFunctions/ob_1.00"
+   },
+   {
+    "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/ob_2/PCIeFunctions/ob_2.00"
+   },
+   {
+    "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/slot_4/PCIeFunctions/slot_4.00"
+   },
+   {
+    "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/ob_3/PCIeFunctions/ob_3.01"
+   }
+  ],
+  "Bios": {
+   "@odata.id": "/redfish/v1/Systems/1/Bios"
+  },
+  "HostName": "REDACTED",
+  "MemorySummary": {
+   "Status": {
+    "Health": "OK",
+    "HealthRollup": "OK",
+    "State": "Enabled"
+   },
+   "TotalSystemMemoryGiB": 64,
+   "Metrics": {
+    "@odata.id": "/redfish/v1/Systems/1/MemorySummary/MemoryMetrics"
+   }
+  },
+  "PCIeFunctions@odata.count": 5,
+  "SerialNumber": "SERIAL",
+  "HostWatchdogTimer": {
+   "FunctionEnabled": false,
+   "TimeoutAction@Redfish.AllowableValues": [
+    "PowerCycle"
+   ],
+   "Status": {
+    "State": "Disabled"
+   },
+   "WarningAction@Redfish.AllowableValues": [
+    "None"
+   ],
+   "WarningAction": "None",
+   "TimeoutAction": "PowerCycle"
+  },
+  "SecureBoot": {
+   "@odata.id": "/redfish/v1/Systems/1/SecureBoot"
+  },
+  "@odata.context": "/redfish/v1/$metadata#ComputerSystem.ComputerSystem",
+  "PCIeDevices": [
+   {
+    "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/ob_3"
+   },
+   {
+    "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/ob_2"
+   },
+   {
+    "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/ob_1"
+   },
+   {
+    "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/slot_4"
+   }
+  ],
+  "ProcessorSummary": {
+   "LogicalProcessorCount": 8,
+   "Metrics": {
+    "@odata.id": "/redfish/v1/Systems/1/ProcessorSummary/ProcessorMetrics"
+   },
+   "Count": 1,
+   "Model": "Intel(R) Xeon(R) E-2334 CPU @ 3.40GHz",
+   "Status": {
+    "Health": "OK",
+    "HealthRollup": "OK",
+    "State": "Enabled"
+   }
+  },
+  "Boot": {
+   "AutomaticRetryAttempts": 50,
+   "BootOrderPropertySelection": "BootOrder",
+   "BootOrder": [
+    "Boot0004",
+    "Boot0000",
+    "Boot0001",
+    "Boot0002",
+    "Boot0003"
+   ],
+   "BootOptions": {
+    "@odata.id": "/redfish/v1/Systems/1/BootOptions"
+   },
+   "AutomaticRetryConfig": "RetryAttempts",
+   "BootSourceOverrideMode": "UEFI",
+   "UefiTargetBootSourceOverride": null,
+   "BootSourceOverrideEnabled": "Disabled",
+   "BootSourceOverrideTarget@Redfish.AllowableValues": [
+    "None",
+    "Pxe",
+    "Cd",
+    "Usb",
+    "Hdd",
+    "BiosSetup",
+    "Diags",
+    "UefiTarget"
+   ],
+   "BootSourceOverrideEnabled@Redfish.AllowableValues": [
+    "Once",
+    "Disabled"
+   ],
+   "BootSourceOverrideTarget": "None"
+  },
+  "UUID": "11111111-2222-3333-4444-555555555555",
+  "PartNumber": null,
+  "PowerState": "On",
+  "Storage": {
+   "@odata.id": "/redfish/v1/Systems/1/Storage"
+  },
+  "LogServices": {
+   "@odata.id": "/redfish/v1/Systems/1/LogServices"
+  },
+  "Id": "1",
+  "EthernetInterfaces": {
+   "@odata.id": "/redfish/v1/Systems/1/EthernetInterfaces"
+  },
+  "Status": {
+   "Health": "OK",
+   "HealthRollup": "OK",
+   "State": "Enabled"
+  },
+  "Processors": {
+   "@odata.id": "/redfish/v1/Systems/1/Processors"
+  },
+  "SKU": "7D8FCTO1WW",
+  "@Redfish.Settings": {
+   "Messages": [],
+   "@odata.type": "#Settings.v1_3_0.Settings",
+   "SettingsObject": {
+    "@odata.id": "/redfish/v1/Systems/1/Pending"
+   },
+   "SupportedApplyTimes": [
+    "OnReset"
+   ],
+   "Time": null
+  },
+  "TrustedModules": [
+   {
+    "InterfaceType": "TPM2_0",
+    "Status": {
+     "Health": "OK",
+     "State": "Enabled"
+    },
+    "FirmwareVersion": "7.2.2.0",
+    "InterfaceTypeSelection": "BiosSetting"
+   }
+  ],
+  "Oem": {
+   "Lenovo": {
+    "TotalPowerOnHours": 60,
+    "SecureBootOverKCSSettings": {
+     "AllowEnableSecureBootOverKCS": true,
+     "AllowDisableSecureBootOverKCS": false
+    },
+    "UefiMemoryTest": {
+     "Behavior": "Disable",
+     "Policy": "Once"
+    },
+    "SystemStatus": "BootingOSOrInUndetectedOS",
+    "TPMSettings": {
+     "AssertRPP": false,
+     "AssertDurationMins": 30,
+     "EnableRPP": true
+    },
+    "BootSettings": {
+     "@odata.id": "/redfish/v1/Systems/1/Oem/Lenovo/BootSettings"
+    },
+    "ScheduledPowerActions": {
+     "@odata.id": "/redfish/v1/Systems/1/Oem/Lenovo/ScheduledPowerActions"
+    },
+    "NumberOfReboots": 3,
+    "Metrics": {
+     "@odata.id": "/redfish/v1/Systems/1/Oem/Lenovo/Metrics"
+    },
+    "FrontPanelUSB": {
+     "InactivityTimeoutMins": 5,
+     "IDButton": "On",
+     "PortSwitchingTo": "Server",
+     "FPMode": "Shared"
+    },
+    "Sensors": {
+     "@odata.id": "/redfish/v1/Chassis/1/Sensors"
+    },
+    "@odata.type": "#LenovoComputerSystem.v1_0_0.LenovoSystemProperties",
+    "HistorySysPerf": {
+     "@odata.id": "/redfish/v1/Systems/1/Oem/Lenovo/HistorySysPerf"
+    }
+   }
+  },
+  "Memory": {
+   "@odata.id": "/redfish/v1/Systems/1/Memory"
+  },
+  "AssetTag": "",
+  "Manufacturer": "Lenovo",
+  "Actions": {
+   "Oem": {
+    "#LenovoComputerSystem.SystemReset": {
+     "ResetType@Redfish.AllowableValues": [
+      "ACPowerCycle"
+     ],
+     "target": "/redfish/v1/Systems/1/Actions/Oem/LenovoComputerSystem.SystemReset",
+     "title": "SystemReset"
+    },
+    "#LenovoComputerSystem.BootToBIOSSetup": {
+     "target": "/redfish/v1/Systems/1/Actions/Oem/LenovoComputerSystem.BootToBIOSSetup",
+     "title": "BootToBIOSSetup"
+    },
+    "#LenovoComputerSystem.CustomizedReset": {
+     "ResetType@Redfish.AllowableValues": [
+      "On"
+     ],
+     "target": "/redfish/v1/Systems/1/Actions/Oem/LenovoComputerSystem.CustomizedReset",
+     "title": "CustomizedReset"
+    }
+   },
+   "#ComputerSystem.Reset": {
+    "target": "/redfish/v1/Systems/1/Actions/ComputerSystem.Reset",
+    "ResetType@Redfish.AllowableValues": [
+     "On",
+     "Nmi",
+     "GracefulShutdown",
+     "GracefulRestart",
+     "ForceOn",
+     "ForceOff",
+     "ForceRestart"
+    ],
+    "@Redfish.ActionInfo": "/redfish/v1/Systems/1/ResetActionInfo",
+    "title": "Reset"
+   }
+  },
+  "@odata.id": "/redfish/v1/Systems/1",
+  "Model": "ThinkSystem ST250 V2",
+  "Links": {
+   "ManagedBy": [
+    {
+     "@odata.id": "/redfish/v1/Managers/1"
+    }
+   ],
+   "CooledBy": [
+    {
+     "@odata.id": "/redfish/v1/Chassis/1/Thermal#/Fans/0"
+    },
+    {
+     "@odata.id": "/redfish/v1/Chassis/1/Thermal#/Fans/1"
+    },
+    {
+     "@odata.id": "/redfish/v1/Chassis/1/Thermal#/Fans/2"
+    }
+   ],
+   "PoweredBy": [
+    {
+     "@odata.id": "/redfish/v1/Chassis/1/Power#/PowerSupplies/0"
+    },
+    {
+     "@odata.id": "/redfish/v1/Chassis/1/Power#/PowerSupplies/1"
+    }
+   ],
+   "Chassis": [
+    {
+     "@odata.id": "/redfish/v1/Chassis/1"
+    }
+   ]
+  },
+  "VirtualMedia": {
+   "@odata.id": "/redfish/v1/Systems/1/VirtualMedia"
+  },
+  "@odata.type": "#ComputerSystem.v1_17_0.ComputerSystem",
+  "IndicatorLED": "Off",
+  "BiosVersion": "TQE122D",
+  "NetworkInterfaces": {
+   "@odata.id": "/redfish/v1/Systems/1/NetworkInterfaces"
+  },
+  "PCIeDevices@odata.count": 4,
+  "SubModel": "7D8F",
+  "Name": "ComputerSystem",
+  "SystemType": "Physical",
+  "Description": "This resource is used to represent a computing system for a Redfish implementation."
+ },
+ "/redfish/v1/AccountService/Accounts/2": {
+  "RoleId": "Operator",
+  "Description": "This resource is used to represent an account for the manager for a Redfish implementation.",
+  "UserName": "homeassistant",
+  "@odata.context": "/redfish/v1/$metadata#ManagerAccount.ManagerAccount",
+  "Oem": {
+   "Lenovo": {
+    "NoPasswordChangeInterval": false,
+    "@odata.type": "#LenovoManagerAccount.v1_0_0.LenovoManagerAccount",
+    "SSHPublicKey": [
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "Enabled": true,
+  "Password": null,
+  "SNMP": {
+   "EncryptionProtocol": "CFB128_AES128",
+   "AuthenticationProtocol": "HMAC_SHA96",
+   "EncryptionKeySet": false,
+   "EncryptionKey": null
+  },
+  "Links": {
+   "Role": {
+    "@odata.id": "/redfish/v1/AccountService/Roles/Operator"
+   }
+  },
+  "PasswordExpiration": "2027-03-14T06:04:51Z",
+  "PasswordChangeRequired": false,
+  "Id": "2",
+  "Name": "User2",
+  "HostBootstrapAccount": false,
+  "@odata.id": "/redfish/v1/AccountService/Accounts/2",
+  "Locked": false,
+  "@odata.type": "#ManagerAccount.v1_8_1.ManagerAccount",
+  "AccountTypes": [
+   "Redfish",
+   "SNMP",
+   "HostConsole",
+   "ManagerConsole",
+   "IPMI",
+   "KVMIP",
+   "VirtualMedia",
+   "WebUI"
+  ]
+ },
+ "/redfish/v1/Systems/1/Memory": {
+  "Members": [
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Memory/1"
+   },
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Memory/2"
+   },
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Memory/3"
+   },
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Memory/4"
+   }
+  ],
+  "Description": "A collection of memory resource instances.",
+  "Name": "Memory Collection",
+  "@odata.type": "#MemoryCollection.MemoryCollection",
+  "@odata.id": "/redfish/v1/Systems/1/Memory",
+  "@odata.context": "/redfish/v1/$metadata#MemoryCollection.MemoryCollection",
+  "Oem": {
+   "Lenovo": {
+    "HistoryMemMetric": {
+     "@odata.id": "/redfish/v1/Systems/1/Memory/Oem/Lenovo/HistoryMemMetric"
+    },
+    "HistoryMemRecovery": {
+     "@odata.id": "/redfish/v1/Systems/1/Memory/Oem/Lenovo/HistoryMemRecovery"
+    }
+   }
+  },
+  "Members@odata.count": 4
+ },
+ "/redfish/v1/Chassis/1/NetworkAdapters": {
+  "@odata.context": "/redfish/v1/$metadata#NetworkAdapterCollection.NetworkAdapterCollection",
+  "Description": "A collection of NetworkAdapter resource instances.",
+  "Name": "NetworkAdapterCollection",
+  "@odata.type": "#NetworkAdapterCollection.NetworkAdapterCollection",
+  "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters",
+  "Members": [
+   {
+    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3"
+   }
+  ],
+  "Members@odata.count": 1
+ },
+ "/redfish/v1/Chassis/1/Power": {
+  "PowerSupplies": [
+   {
+    "RelatedItem@odata.count": 1,
+    "PowerSupplyType": "AC",
+    "Model": "LENOVO-SP57A96629",
+    "InputRanges": [
+     {
+      "OutputWattage": 550,
+      "MaximumVoltage": 240,
+      "InputType": "AC",
+      "MinimumVoltage": 200
+     }
+    ],
+    "Manufacturer": "ACBE",
+    "EfficiencyPercent": 64,
+    "Oem": {
+     "Lenovo": {
+      "FruPartNumber": "02YF622",
+      "HistoryPowerSupplyMetric": {
+       "@odata.id": "/redfish/v1/Chassis/1/Power/PowerSupplies/0/Oem/Lenovo/HistoryPowerSupplyMetric"
+      },
+      "Location": {
+       "InfoFormat": "Slot X",
+       "Info": "Slot 1"
+      },
+      "@odata.type": "#LenovoPower.v1_0_0.PowerSupply"
+     }
+    },
+    "LineInputVoltage": 220,
+    "PartNumber": "SP57A96629",
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Chassis/1"
+     }
+    ],
+    "HotPluggable": true,
+    "PowerCapacityWatts": 550,
+    "FirmwareVersion": "1.62",
+    "PowerOutputWatts": 22,
+    "LastPowerOutputWatts": 41,
+    "PowerInputWatts": 34,
+    "Status": {
+     "Health": "OK",
+     "State": "Enabled"
+    },
+    "Name": "PSU1",
+    "LineInputVoltageType": "ACMidLine",
+    "@odata.id": "/redfish/v1/Chassis/1/Power#/PowerSupplies/0",
+    "MemberId": "0",
+    "Location": {
+     "PartLocation": {
+      "LocationType": "Slot",
+      "ServiceLabel": "PSU1",
+      "LocationOrdinalValue": 1
+     }
+    },
+    "SerialNumber": "SERIAL"
+   },
+   {
+    "RelatedItem@odata.count": 1,
+    "PowerSupplyType": "AC",
+    "Model": "LENOVO-SP57A96629",
+    "InputRanges": [
+     {
+      "OutputWattage": 550,
+      "MaximumVoltage": 240,
+      "InputType": "AC",
+      "MinimumVoltage": 200
+     }
+    ],
+    "Manufacturer": "ACBE",
+    "EfficiencyPercent": 60,
+    "Oem": {
+     "Lenovo": {
+      "FruPartNumber": "02YF622",
+      "HistoryPowerSupplyMetric": {
+       "@odata.id": "/redfish/v1/Chassis/1/Power/PowerSupplies/1/Oem/Lenovo/HistoryPowerSupplyMetric"
+      },
+      "Location": {
+       "InfoFormat": "Slot X",
+       "Info": "Slot 2"
+      },
+      "@odata.type": "#LenovoPower.v1_0_0.PowerSupply"
+     }
+    },
+    "LineInputVoltage": 220,
+    "PartNumber": "SP57A96629",
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Chassis/1"
+     }
+    ],
+    "HotPluggable": true,
+    "PowerCapacityWatts": 550,
+    "FirmwareVersion": "1.62",
+    "PowerOutputWatts": 23,
+    "LastPowerOutputWatts": 41,
+    "PowerInputWatts": 38,
+    "Status": {
+     "Health": "OK",
+     "State": "Enabled"
+    },
+    "Name": "PSU2",
+    "LineInputVoltageType": "ACMidLine",
+    "@odata.id": "/redfish/v1/Chassis/1/Power#/PowerSupplies/1",
+    "MemberId": "1",
+    "Location": {
+     "PartLocation": {
+      "LocationType": "Slot",
+      "ServiceLabel": "PSU2",
+      "LocationOrdinalValue": 2
+     }
+    },
+    "SerialNumber": "SERIAL"
+   }
+  ],
+  "PowerSupplies@odata.count": 2,
+  "Voltages@odata.count": 4,
+  "Redundancy@odata.count": 1,
+  "PowerControl@odata.count": 3,
+  "Voltages": [
+   {
+    "RelatedItem@odata.count": 2,
+    "LowerThresholdNonCritical": 2.39,
+    "ReadingVolts": 2.93,
+    "PhysicalContext": "VoltageRegulator",
+    "LowerThresholdCritical": 2.25,
+    "MemberId": "0",
+    "Status": {
+     "State": "Enabled"
+    },
+    "Name": "CMOS Battery",
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Systems/1"
+     },
+     {
+      "@odata.id": "/redfish/v1/Chassis/1"
+     }
+    ],
+    "MinReadingRange": null,
+    "@odata.id": "/redfish/v1/Chassis/1/Power#/Voltages/0",
+    "SensorNumber": 3,
+    "MaxReadingRange": 3.32
+   },
+   {
+    "RelatedItem@odata.count": 2,
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Systems/1"
+     },
+     {
+      "@odata.id": "/redfish/v1/Chassis/1"
+     }
+    ],
+    "ReadingVolts": 3.37,
+    "PhysicalContext": "VoltageRegulator",
+    "LowerThresholdCritical": 2.96,
+    "UpperThresholdCritical": 3.63,
+    "MemberId": "1",
+    "Status": {
+     "State": "Enabled"
+    },
+    "Name": "SysBrd 3.3V",
+    "MinReadingRange": null,
+    "MaxReadingRange": 3.98,
+    "SensorNumber": 160,
+    "@odata.id": "/redfish/v1/Chassis/1/Power#/Voltages/1"
+   },
+   {
+    "RelatedItem@odata.count": 2,
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Systems/1"
+     },
+     {
+      "@odata.id": "/redfish/v1/Chassis/1"
+     }
+    ],
+    "ReadingVolts": 5.01,
+    "PhysicalContext": "VoltageRegulator",
+    "LowerThresholdCritical": 4.51,
+    "UpperThresholdCritical": 5.5,
+    "MemberId": "2",
+    "Status": {
+     "State": "Enabled"
+    },
+    "Name": "SysBrd 5V",
+    "MinReadingRange": null,
+    "MaxReadingRange": 5.87,
+    "SensorNumber": 161,
+    "@odata.id": "/redfish/v1/Chassis/1/Power#/Voltages/2"
+   },
+   {
+    "RelatedItem@odata.count": 2,
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Systems/1"
+     },
+     {
+      "@odata.id": "/redfish/v1/Chassis/1"
+     }
+    ],
+    "ReadingVolts": 11.99,
+    "PhysicalContext": "VoltageRegulator",
+    "LowerThresholdCritical": 10.62,
+    "UpperThresholdCritical": 13.2,
+    "MemberId": "3",
+    "Status": {
+     "State": "Enabled"
+    },
+    "Name": "SysBrd 12V",
+    "MinReadingRange": null,
+    "MaxReadingRange": 14.03,
+    "SensorNumber": 162,
+    "@odata.id": "/redfish/v1/Chassis/1/Power#/Voltages/3"
+   }
+  ],
+  "Description": "Power Consumption and Power Limiting",
+  "PowerControl": [
+   {
+    "PowerAvailableWatts": 0,
+    "PowerConsumedWatts": 73,
+    "PhysicalContext": "Chassis",
+    "PowerAllocatedWatts": 660,
+    "Oem": {
+     "Lenovo": {
+      "PowerUtilization": {
+       "CapacityMinDC": null,
+       "EnablePowerCapping": false,
+       "GuaranteedInWatts": 65535,
+       "LimitMode": "AC",
+       "MaxLimitInWatts": 660,
+       "MinLimitInWatts": 0,
+       "CapacityMaxAC": null,
+       "CapacityMaxDC": null,
+       "CapacityMinAC": null
+      },
+      "HistoryPowerMetric": {
+       "@odata.id": "/redfish/v1/Chassis/1/Power/PowerControl/0/Oem/Lenovo/HistoryPowerMetric"
+      },
+      "@odata.type": "#LenovoPower.v1_0_0.PowerControl"
+     }
+    },
+    "PowerCapacityWatts": 660,
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Chassis/1"
+     }
+    ],
+    "MemberId": "0",
+    "PowerMetrics": {
+     "MaxConsumedWatts": 62,
+     "MinConsumedWatts": 34,
+     "AverageConsumedWatts": 42,
+     "IntervalInMin": 1
+    },
+    "Name": "Server Power Control",
+    "RelatedItem@odata.count": 1,
+    "@odata.id": "/redfish/v1/Chassis/1/Power#/PowerControl/0",
+    "Status": {
+     "Health": "OK",
+     "HealthRollup": "OK",
+     "State": "Enabled"
+    },
+    "PowerRequestedWatts": null,
+    "PowerLimit": {
+     "LimitException": "NoAction",
+     "LimitInWatts": null
+    }
+   },
+   {
+    "RelatedItem@odata.count": 1,
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Systems/1/Processors"
+     }
+    ],
+    "PhysicalContext": "CPUSubsystem",
+    "MemberId": "1",
+    "PowerMetrics": {
+     "MaxConsumedWatts": 46,
+     "MinConsumedWatts": 7,
+     "AverageConsumedWatts": 8,
+     "IntervalInMin": 1
+    },
+    "Name": "CPU Sub-system Power",
+    "@odata.id": "/redfish/v1/Chassis/1/Power#/PowerControl/1",
+    "Status": {
+     "Health": "OK",
+     "HealthRollup": null,
+     "State": "Enabled"
+    },
+    "PowerConsumedWatts": 7
+   },
+   {
+    "RelatedItem@odata.count": 1,
+    "PowerConsumedWatts": 4,
+    "PhysicalContext": "MemorySubsystem",
+    "MemberId": "2",
+    "Status": {
+     "Health": "OK",
+     "HealthRollup": null,
+     "State": "Enabled"
+    },
+    "Name": "Memory Sub-system Power",
+    "@odata.id": "/redfish/v1/Chassis/1/Power#/PowerControl/2",
+    "PowerMetrics": {
+     "MaxConsumedWatts": 8,
+     "MinConsumedWatts": 4,
+     "AverageConsumedWatts": 4,
+     "IntervalInMin": 1
+    },
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Systems/1/Memory"
+     }
+    ]
+   }
+  ],
+  "Id": "Power",
+  "Name": "Power",
+  "@odata.type": "#Power.v1_7_1.Power",
+  "@odata.id": "/redfish/v1/Chassis/1/Power",
+  "@odata.context": "/redfish/v1/$metadata#Power.Power",
+  "Oem": {
+   "Lenovo": {
+    "RandomDelay": false,
+    "@odata.type": "#LenovoPower.v1_0_0.Capabilities",
+    "PowerOnPermissionEnabled": true,
+    "WakeOnLANEnabled": true,
+    "PowerRestorePolicy": "Restore",
+    "LocalPowerControlEnabled": true
+   }
+  },
+  "Redundancy": [
+   {
+    "RedundancySet@odata.count": 2,
+    "MinNumNeeded": 2,
+    "RedundancyEnabled": true,
+    "Mode": "N+m",
+    "RedundancySet": [
+     {
+      "@odata.id": "/redfish/v1/Chassis/1/Power#/PowerSupplies/0"
+     },
+     {
+      "@odata.id": "/redfish/v1/Chassis/1/Power#/PowerSupplies/1"
+     }
+    ],
+    "MemberId": "0",
+    "Status": {
+     "Health": "OK",
+     "State": "Enabled"
+    },
+    "Name": "PSU Redundancy",
+    "@odata.id": "/redfish/v1/Chassis/1/Power#/Redundancy/0",
+    "Oem": {
+     "Lenovo": {
+      "PowerRedundancySettings": {
+       "PowerRedundancyPolicy": "RedundantWithThrottling",
+       "EstimatedUsage": null,
+       "MaxPowerLimitWatts": 660,
+       "PowerFailureLimit": 1
+      },
+      "NonRedundantAvailablePower": 660,
+      "@odata.type": "#LenovoRedundancy.v1_0_0.LenovoRedundancyProperties"
+     }
+    },
+    "MaxNumSupported": 2
+   }
+  ]
+ },
+ "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA/Drives/Drive.Bay_4": {
+  "HotspareType": "None",
+  "Identifiers": [
+   {
+    "DurableNameFormat": "UUID",
+    "DurableName": "11111111-2222-3333-4444-555555555555"
+   }
+  ],
+  "EncryptionStatus": null,
+  "Status": {
+   "Health": "OK",
+   "State": "Enabled"
+  },
+  "SerialNumber": "N/A",
+  "Manufacturer": "N/A",
+  "Description": "This resource is used to represent a drive for a Redfish implementation.",
+  "MediaType": "SSD",
+  "CapableSpeedGbs": null,
+  "RotationSpeedRPM": 0,
+  "Protocol": "SATA",
+  "StatusIndicator": null,
+  "@odata.context": "/redfish/v1/$metadata#Drive.Drive",
+  "PartNumber": "MZ7KH960HAJR",
+  "CapacityBytes": 894250000000,
+  "BlockSizeBytes": null,
+  "EncryptionAbility": null,
+  "NegotiatedSpeedGbs": null,
+  "Revision": "HXM7904Q",
+  "Oem": {
+   "Lenovo": {
+    "Temperature": null,
+    "@odata.type": "#LenovoDrive.v1_0_0.LenovoDrive"
+   }
+  },
+  "Links": {
+   "PCIeFunctions": [
+    {
+     "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/ob_2/PCIeFunctions/ob_2.00"
+    }
+   ],
+   "Chassis": {
+    "@odata.id": "/redfish/v1/Chassis/1"
+   },
+   "Volumes": []
+  },
+  "PhysicalLocation": {
+   "PartLocation": {
+    "LocationType": "Bay",
+    "LocationOrdinalValue": 4,
+    "ServiceLabel": "Drive 4"
+   }
+  },
+  "Name": "894.25GB SATA SSD",
+  "PredictedMediaLifeLeftPercent": null,
+  "Id": "Drive.Bay_4",
+  "Model": "SAMSUNG MZ7KH960HAJR",
+  "@odata.type": "#Drive.v1_14_0.Drive",
+  "@odata.id": "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA/Drives/Drive.Bay_4",
+  "FailurePredicted": false,
+  "AssetTag": "",
+  "SKU": "N/A"
+ },
+ "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA/Drives/Drive.Bay_5": {
+  "CapableSpeedGbs": null,
+  "Manufacturer": "N/A",
+  "Status": {
+   "Health": "OK",
+   "State": "Enabled"
+  },
+  "MediaType": "SSD",
+  "RotationSpeedRPM": 0,
+  "HotspareType": "None",
+  "Description": "This resource is used to represent a drive for a Redfish implementation.",
+  "SerialNumber": "N/A",
+  "SKU": "N/A",
+  "PartNumber": "MZ7KH960HAJR",
+  "CapacityBytes": 894250000000,
+  "Identifiers": [
+   {
+    "DurableName": "11111111-2222-3333-4444-555555555555",
+    "DurableNameFormat": "UUID"
+   }
+  ],
+  "@odata.context": "/redfish/v1/$metadata#Drive.Drive",
+  "Oem": {
+   "Lenovo": {
+    "Temperature": null,
+    "@odata.type": "#LenovoDrive.v1_0_0.LenovoDrive"
+   }
+  },
+  "Revision": "HXM7904Q",
+  "Protocol": "SATA",
+  "PredictedMediaLifeLeftPercent": null,
+  "StatusIndicator": null,
+  "Model": "SAMSUNG MZ7KH960HAJR",
+  "PhysicalLocation": {
+   "PartLocation": {
+    "LocationOrdinalValue": 5,
+    "ServiceLabel": "Drive 5",
+    "LocationType": "Bay"
+   }
+  },
+  "Links": {
+   "Volumes": [],
+   "Chassis": {
+    "@odata.id": "/redfish/v1/Chassis/1"
+   },
+   "PCIeFunctions": [
+    {
+     "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/ob_2/PCIeFunctions/ob_2.00"
+    }
+   ]
+  },
+  "NegotiatedSpeedGbs": null,
+  "EncryptionAbility": null,
+  "BlockSizeBytes": null,
+  "Id": "Drive.Bay_5",
+  "Name": "894.25GB SATA SSD",
+  "@odata.type": "#Drive.v1_14_0.Drive",
+  "@odata.id": "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA/Drives/Drive.Bay_5",
+  "FailurePredicted": false,
+  "AssetTag": "",
+  "EncryptionStatus": null
+ },
+ "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA/Drives/Drive.Bay_6": {
+  "RotationSpeedRPM": 0,
+  "PartNumber": "MZ7KH960HAJR",
+  "CapableSpeedGbs": null,
+  "BlockSizeBytes": null,
+  "EncryptionStatus": null,
+  "HotspareType": "None",
+  "Description": "This resource is used to represent a drive for a Redfish implementation.",
+  "Identifiers": [
+   {
+    "DurableName": "11111111-2222-3333-4444-555555555555",
+    "DurableNameFormat": "UUID"
+   }
+  ],
+  "Revision": "HXM7904Q",
+  "PhysicalLocation": {
+   "PartLocation": {
+    "LocationType": "Bay",
+    "LocationOrdinalValue": 6,
+    "ServiceLabel": "Drive 6"
+   }
+  },
+  "SKU": "N/A",
+  "AssetTag": "",
+  "PredictedMediaLifeLeftPercent": null,
+  "Status": {
+   "Health": "OK",
+   "State": "Enabled"
+  },
+  "Oem": {
+   "Lenovo": {
+    "Temperature": null,
+    "@odata.type": "#LenovoDrive.v1_0_0.LenovoDrive"
+   }
+  },
+  "StatusIndicator": null,
+  "Model": "SAMSUNG MZ7KH960HAJR",
+  "SerialNumber": "N/A",
+  "CapacityBytes": 894250000000,
+  "FailurePredicted": false,
+  "Links": {
+   "Volumes": [],
+   "Chassis": {
+    "@odata.id": "/redfish/v1/Chassis/1"
+   },
+   "PCIeFunctions": [
+    {
+     "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/ob_2/PCIeFunctions/ob_2.00"
+    }
+   ]
+  },
+  "Protocol": "SATA",
+  "@odata.context": "/redfish/v1/$metadata#Drive.Drive",
+  "NegotiatedSpeedGbs": null,
+  "Id": "Drive.Bay_6",
+  "Name": "894.25GB SATA SSD",
+  "@odata.type": "#Drive.v1_14_0.Drive",
+  "@odata.id": "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA/Drives/Drive.Bay_6",
+  "EncryptionAbility": null,
+  "MediaType": "SSD",
+  "Manufacturer": "N/A"
+ },
+ "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA/Drives/Drive.Bay_7": {
+  "Manufacturer": "N/A",
+  "SKU": "N/A",
+  "MediaType": "SSD",
+  "CapableSpeedGbs": null,
+  "RotationSpeedRPM": 0,
+  "PartNumber": "MZ7KH960HAJR",
+  "EncryptionStatus": null,
+  "BlockSizeBytes": null,
+  "EncryptionAbility": null,
+  "PhysicalLocation": {
+   "PartLocation": {
+    "LocationOrdinalValue": 7,
+    "ServiceLabel": "Drive 7",
+    "LocationType": "Bay"
+   }
+  },
+  "@odata.id": "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA/Drives/Drive.Bay_7",
+  "HotspareType": "None",
+  "SerialNumber": "N/A",
+  "@odata.context": "/redfish/v1/$metadata#Drive.Drive",
+  "Oem": {
+   "Lenovo": {
+    "@odata.type": "#LenovoDrive.v1_0_0.LenovoDrive",
+    "Temperature": null
+   }
+  },
+  "Description": "This resource is used to represent a drive for a Redfish implementation.",
+  "NegotiatedSpeedGbs": null,
+  "Protocol": "SATA",
+  "Revision": "HXM7904Q",
+  "@odata.type": "#Drive.v1_14_0.Drive",
+  "Links": {
+   "Volumes": [],
+   "PCIeFunctions": [
+    {
+     "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/ob_2/PCIeFunctions/ob_2.00"
+    }
+   ],
+   "Chassis": {
+    "@odata.id": "/redfish/v1/Chassis/1"
+   }
+  },
+  "PredictedMediaLifeLeftPercent": null,
+  "Status": {
+   "Health": "OK",
+   "State": "Enabled"
+  },
+  "Id": "Drive.Bay_7",
+  "StatusIndicator": null,
+  "Model": "SAMSUNG MZ7KH960HAJR",
+  "Name": "894.25GB SATA SSD",
+  "CapacityBytes": 894250000000,
+  "FailurePredicted": false,
+  "Identifiers": [
+   {
+    "DurableNameFormat": "UUID",
+    "DurableName": "11111111-2222-3333-4444-555555555555"
+   }
+  ],
+  "AssetTag": ""
+ },
+ "/redfish/v1/Systems/1/Processors/1": {
+  "EnvironmentMetrics": {
+   "@odata.id": "/redfish/v1/Systems/1/Processors/1/EnvironmentMetrics"
+  },
+  "ProcessorMemory": [
+   {
+    "MemoryType": "L1Cache",
+    "SpeedMHz": null,
+    "IntegratedMemory": true,
+    "CapacityMiB": 0
+   },
+   {
+    "MemoryType": "L2Cache",
+    "SpeedMHz": null,
+    "IntegratedMemory": true,
+    "CapacityMiB": 2
+   },
+   {
+    "MemoryType": "L3Cache",
+    "SpeedMHz": null,
+    "IntegratedMemory": true,
+    "CapacityMiB": 8
+   }
+  ],
+  "MaxSpeedMHz": 4800,
+  "Status": {
+   "State": "Enabled",
+   "Health": "OK"
+  },
+  "Description": "This resource is used to represent a processor for a Redfish implementation.",
+  "SerialNumber": "none",
+  "Model": "Intel(R) Xeon(R) E-2334 CPU @ 3.40GHz",
+  "ProcessorArchitecture": "x86",
+  "Metrics": {
+   "@odata.id": "/redfish/v1/Systems/1/Processors/1/ProcessorMetrics"
+  },
+  "TDPWatts": null,
+  "TotalEnabledCores": 4,
+  "Manufacturer": "Intel(R) Corporation",
+  "Version": "Intel(R) Xeon(R) E-2334 CPU @ 3.40GHz",
+  "TotalThreads": 8,
+  "SystemInterface": {
+   "InterfaceType": "UPI"
+  },
+  "Socket": "CPU 1",
+  "TotalCores": 4,
+  "PartNumber": "none",
+  "Links": {
+   "Chassis": {
+    "@odata.id": "/redfish/v1/Chassis/1"
+   }
+  },
+  "ProcessorType": "CPU",
+  "InstructionSet": "x86-64",
+  "@odata.context": "/redfish/v1/$metadata#Processor.Processor",
+  "ProcessorId": {
+   "IdentificationRegisters": "0x000a0671bfebfbff",
+   "VendorId": "GenuineIntel",
+   "Step": "0x01",
+   "EffectiveFamily": "0x06",
+   "EffectiveModel": "0xa7",
+   "MicrocodeInfo": null
+  },
+  "Name": "Processor 1",
+  "@odata.type": "#Processor.v1_14_0.Processor",
+  "@odata.id": "/redfish/v1/Systems/1/Processors/1",
+  "Oem": {
+   "Lenovo": {
+    "NumberOfEnabledCores": 4,
+    "ProcessorFamily": 179,
+    "CurrentClockSpeedMHz": 4554,
+    "@odata.type": "#LenovoProcessor.v1_0_0.LenovoProcessor",
+    "CacheInfo": [
+     {
+      "CacheLevel": "L1",
+      "InstalledSizeKByte": 128,
+      "MaxCacheSizeKByte": 128
+     },
+     {
+      "CacheLevel": "L2",
+      "InstalledSizeKByte": 2048,
+      "MaxCacheSizeKByte": 2048
+     },
+     {
+      "CacheLevel": "L3",
+      "InstalledSizeKByte": 8192,
+      "MaxCacheSizeKByte": 8192
+     }
+    ],
+    "ExternalBusClockSpeedMHz": 100
+   }
+  },
+  "Location": {
+   "PartLocation": {
+    "ServiceLabel": "CPU 1",
+    "LocationType": "Socket",
+    "LocationOrdinalValue": 0
+   }
+  },
+  "Id": "1"
+ },
+ "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA": {
+  "StorageControllers": [
+   {
+    "Model": "VMD",
+    "Manufacturer": "Intel",
+    "Status": {
+     "Health": "OK",
+     "State": "Disabled"
+    },
+    "SupportedDeviceProtocols": [
+     "SATA"
+    ],
+    "MemberId": "0",
+    "Name": "VROC",
+    "@odata.id": "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA#/StorageControllers/0",
+    "SupportedControllerProtocols": [
+     "PCIe"
+    ],
+    "AssetTag": ""
+   }
+  ],
+  "StoragePools": {
+   "@odata.id": "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA/StoragePools"
+  },
+  "Drives": [
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA/Drives/Drive.Bay_4"
+   },
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA/Drives/Drive.Bay_5"
+   },
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA/Drives/Drive.Bay_6"
+   },
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA/Drives/Drive.Bay_7"
+   }
+  ],
+  "Status": {
+   "Health": "OK",
+   "HealthRollup": "OK",
+   "State": "Enabled"
+  },
+  "Links": {
+   "Enclosures@odata.count": 1,
+   "Enclosures": [
+    {
+     "@odata.id": "/redfish/v1/Chassis/1"
+    }
+   ]
+  },
+  "Description": "This resource is used to represent a storage for Redfish implementation.",
+  "StorageControllers@odata.count": 1,
+  "Volumes": {
+   "@odata.id": "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA/Volumes"
+  },
+  "Name": "Direct attached SATA storage",
+  "@odata.type": "#Storage.v1_12_0.Storage",
+  "@odata.id": "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA",
+  "Drives@odata.count": 4,
+  "Id": "Direct_Attached_SATA",
+  "@odata.context": "/redfish/v1/$metadata#Storage.Storage"
+ },
+ "/redfish/v1/Chassis/1/Thermal": {
+  "Fans@odata.count": 3,
+  "Temperatures": [
+   {
+    "PhysicalContext": "Intake",
+    "MinReadingRangeTemp": 0,
+    "ReadingCelsius": 16,
+    "LowerThresholdCritical": null,
+    "UpperThresholdCritical": 47,
+    "Status": {
+     "Health": "OK",
+     "State": "Enabled"
+    },
+    "LowerThresholdNonCritical": null,
+    "UpperThresholdNonCritical": 45,
+    "MemberId": "0",
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Systems/1"
+     },
+     {
+      "@odata.id": "/redfish/v1/Chassis/1"
+     }
+    ],
+    "Name": "Ambient Temp",
+    "SensorNumber": 208,
+    "@odata.id": "/redfish/v1/Chassis/1/Thermal#/Temperatures/0",
+    "MaxReadingRangeTemp": 50,
+    "UpperThresholdFatal": 50,
+    "LowerThresholdFatal": null
+   },
+   {
+    "PhysicalContext": "CPU",
+    "MinReadingRangeTemp": 0,
+    "LowerThresholdCritical": null,
+    "ReadingCelsius": 32,
+    "UpperThresholdCritical": null,
+    "Status": {
+     "Health": "OK",
+     "State": "Enabled"
+    },
+    "LowerThresholdNonCritical": null,
+    "UpperThresholdNonCritical": null,
+    "MemberId": "1",
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Systems/1/Processors/1"
+     }
+    ],
+    "Name": "CPU 1 Temp",
+    "SensorNumber": 211,
+    "@odata.id": "/redfish/v1/Chassis/1/Thermal#/Temperatures/1",
+    "MaxReadingRangeTemp": null,
+    "UpperThresholdFatal": null,
+    "LowerThresholdFatal": null
+   },
+   {
+    "PhysicalContext": "CPU",
+    "MinReadingRangeTemp": -51,
+    "LowerThresholdCritical": null,
+    "LowerThresholdNonCritical": null,
+    "UpperThresholdCritical": null,
+    "SensorNumber": 216,
+    "Status": {
+     "Health": "OK",
+     "State": "Enabled"
+    },
+    "UpperThresholdNonCritical": null,
+    "MemberId": "2",
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Systems/1/Processors/1"
+     }
+    ],
+    "ReadingCelsius": -51,
+    "Name": "CPU 1 DTS",
+    "@odata.id": "/redfish/v1/Chassis/1/Thermal#/Temperatures/2",
+    "MaxReadingRangeTemp": 0,
+    "UpperThresholdFatal": null,
+    "LowerThresholdFatal": null
+   },
+   {
+    "PhysicalContext": "SystemBoard",
+    "UpperThresholdFatal": null,
+    "ReadingCelsius": null,
+    "Status": {
+     "Health": null,
+     "State": "Absent"
+    },
+    "UpperThresholdCritical": null,
+    "SensorNumber": null,
+    "LowerThresholdCritical": null,
+    "UpperThresholdNonCritical": null,
+    "MemberId": "3",
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Systems/1"
+     },
+     {
+      "@odata.id": "/redfish/v1/Chassis/1"
+     }
+    ],
+    "Name": "BoardAverageTemp",
+    "LowerThresholdNonCritical": null,
+    "@odata.id": "/redfish/v1/Chassis/1/Thermal#/Temperatures/3",
+    "MaxReadingRangeTemp": null,
+    "MinReadingRangeTemp": null,
+    "LowerThresholdFatal": null
+   }
+  ],
+  "Status": {
+   "HealthRollup": "OK",
+   "State": "Enabled"
+  },
+  "Description": "It represents the properties for Temperature and Cooling.",
+  "Temperatures@odata.count": 4,
+  "Id": "1",
+  "Name": "Thermal",
+  "@odata.type": "#Thermal.v1_7_1.Thermal",
+  "@odata.id": "/redfish/v1/Chassis/1/Thermal",
+  "Fans": [
+   {
+    "MinReadingRange": 0,
+    "ReadingUnits": "RPM",
+    "SensorNumber": 89,
+    "MaxReadingRange": 4335,
+    "LowerThresholdNonCritical": null,
+    "Reading": 680,
+    "HotPluggable": true,
+    "LowerThresholdCritical": 306,
+    "Oem": {
+     "Lenovo": {
+      "Location": {
+       "InfoFormat": "Slot X",
+       "Info": "Slot 2"
+      },
+      "@odata.type": "#LenovoThermal.v1_0_0.LenovoFan"
+     }
+    },
+    "FanName": "Fan 2 Tach",
+    "UpperThresholdCritical": null,
+    "Status": {
+     "Health": "OK",
+     "State": "Enabled"
+    },
+    "UpperThresholdNonCritical": null,
+    "MemberId": "0",
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Systems/1"
+     },
+     {
+      "@odata.id": "/redfish/v1/Chassis/1"
+     }
+    ],
+    "Name": "Fan 2 Tach",
+    "Location": {
+     "PartLocation": {
+      "ServiceLabel": "Fan 2 Tach",
+      "LocationType": "Slot",
+      "LocationOrdinalValue": 2
+     }
+    },
+    "@odata.id": "/redfish/v1/Chassis/1/Thermal#/Fans/0",
+    "PhysicalContext": "Fan",
+    "UpperThresholdFatal": null,
+    "LowerThresholdFatal": null
+   },
+   {
+    "MinReadingRange": 0,
+    "ReadingUnits": "RPM",
+    "SensorNumber": 90,
+    "MaxReadingRange": 3315,
+    "LowerThresholdNonCritical": null,
+    "Reading": 1625,
+    "HotPluggable": true,
+    "LowerThresholdCritical": 234,
+    "Oem": {
+     "Lenovo": {
+      "Location": {
+       "InfoFormat": "Slot X",
+       "Info": "Slot 3"
+      },
+      "@odata.type": "#LenovoThermal.v1_0_0.LenovoFan"
+     }
+    },
+    "FanName": "Fan 4 Tach",
+    "UpperThresholdCritical": null,
+    "Status": {
+     "Health": "OK",
+     "State": "Enabled"
+    },
+    "UpperThresholdNonCritical": null,
+    "MemberId": "1",
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Systems/1"
+     },
+     {
+      "@odata.id": "/redfish/v1/Chassis/1"
+     }
+    ],
+    "Name": "Fan 4 Tach",
+    "Location": {
+     "PartLocation": {
+      "ServiceLabel": "Fan 4 Tach",
+      "LocationType": "Slot",
+      "LocationOrdinalValue": 3
+     }
+    },
+    "@odata.id": "/redfish/v1/Chassis/1/Thermal#/Fans/1",
+    "PhysicalContext": "Fan",
+    "UpperThresholdFatal": null,
+    "LowerThresholdFatal": null
+   },
+   {
+    "MinReadingRange": 0,
+    "ReadingUnits": "RPM",
+    "SensorNumber": 91,
+    "MaxReadingRange": 2805,
+    "LowerThresholdNonCritical": null,
+    "Reading": 924,
+    "HotPluggable": true,
+    "LowerThresholdCritical": 198,
+    "Oem": {
+     "Lenovo": {
+      "Location": {
+       "InfoFormat": "Slot X",
+       "Info": "Slot 4"
+      },
+      "@odata.type": "#LenovoThermal.v1_0_0.LenovoFan"
+     }
+    },
+    "FanName": "Fan 3 Tach",
+    "UpperThresholdCritical": null,
+    "Status": {
+     "Health": "OK",
+     "State": "Enabled"
+    },
+    "UpperThresholdNonCritical": null,
+    "MemberId": "2",
+    "RelatedItem": [
+     {
+      "@odata.id": "/redfish/v1/Systems/1"
+     },
+     {
+      "@odata.id": "/redfish/v1/Chassis/1"
+     }
+    ],
+    "Name": "Fan 3 Tach",
+    "Location": {
+     "PartLocation": {
+      "ServiceLabel": "Fan 3 Tach",
+      "LocationType": "Slot",
+      "LocationOrdinalValue": 4
+     }
+    },
+    "@odata.id": "/redfish/v1/Chassis/1/Thermal#/Fans/2",
+    "PhysicalContext": "Fan",
+    "UpperThresholdFatal": null,
+    "LowerThresholdFatal": null
+   }
+  ],
+  "Oem": {
+   "Lenovo": {
+    "HistoryTempMetric": {
+     "@odata.id": "/redfish/v1/Chassis/1/Thermal/Oem/Lenovo/HistoryTempMetric"
+    },
+    "@odata.type": "#LenovoThermal.v1_0_0.LenovoThermal"
+   }
+  },
+  "@odata.context": "/redfish/v1/$metadata#Thermal.Thermal"
+ },
+ "/redfish/v1/UpdateService/FirmwareInventory/BMC-Primary": {
+  "Description": "The information of BMC (Primary) firmware.",
+  "ReleaseDate": "2025-06-10T00:00:00Z",
+  "SoftwareId": "BMC-TGBT-10",
+  "@odata.context": "/redfish/v1/$metadata#SoftwareInventory.SoftwareInventory",
+  "Manufacturer": "Lenovo",
+  "Updateable": true,
+  "RelatedItem": [
+   {
+    "@odata.id": "/redfish/v1/Managers/1"
+   }
+  ],
+  "WriteProtected": true,
+  "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/BMC-Primary",
+  "Version": "56E-5.11",
+  "Name": "Firmware:BMC",
+  "RelatedItem@odata.count": 1,
+  "LowestSupportedVersion": null,
+  "Status": {
+   "State": "Enabled",
+   "Health": "OK",
+   "HealthRollup": "OK"
+  },
+  "@odata.type": "#SoftwareInventory.v1_5_0.SoftwareInventory",
+  "Id": "BMC-Primary"
+ },
+ "/redfish/v1/UpdateService/FirmwareInventory/UEFI": {
+  "Updateable": true,
+  "WriteProtected": true,
+  "Version": "22D-7.20",
+  "Description": "The information of UEFI firmware.",
+  "RelatedItem@odata.count": 1,
+  "LowestSupportedVersion": null,
+  "@odata.context": "/redfish/v1/$metadata#SoftwareInventory.SoftwareInventory",
+  "ReleaseDate": "2025-08-01T00:00:00Z",
+  "RelatedItem": [
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Bios"
+   }
+  ],
+  "SoftwareId": "UEFI-TQE1-6",
+  "Id": "UEFI",
+  "Name": "Firmware:UEFI",
+  "@odata.type": "#SoftwareInventory.v1_5_0.SoftwareInventory",
+  "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/UEFI",
+  "Manufacturer": "Lenovo",
+  "Status": {
+   "Health": "OK",
+   "HealthRollup": "OK",
+   "State": "Enabled"
+  }
+ },
+ "/redfish/v1/UpdateService/FirmwareInventory/LXPM": {
+  "Status": {
+   "HealthRollup": "OK",
+   "State": "Enabled",
+   "Health": "OK"
+  },
+  "Version": "30J-3.31.01",
+  "RelatedItem@odata.count": 1,
+  "LowestSupportedVersion": null,
+  "@odata.context": "/redfish/v1/$metadata#SoftwareInventory.SoftwareInventory",
+  "ReleaseDate": "2025-06-12T00:00:00Z",
+  "SoftwareId": "LXPM-XWL1-4",
+  "Description": "The information of LXPM firmware.",
+  "Manufacturer": "Lenovo",
+  "RelatedItem": [
+   {
+    "@odata.id": "/redfish/v1/Systems/1"
+   }
+  ],
+  "Name": "Firmware:LXPM",
+  "@odata.type": "#SoftwareInventory.v1_5_0.SoftwareInventory",
+  "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/LXPM",
+  "Id": "LXPM",
+  "Updateable": true,
+  "WriteProtected": true
+ },
+ "/redfish/v1/Systems/1/Storage": {
+  "Description": "A collection of storage resource instances",
+  "@odata.context": "/redfish/v1/$metadata#StorageCollection.StorageCollection",
+  "Name": "StorageCollection",
+  "@odata.type": "#StorageCollection.StorageCollection",
+  "@odata.id": "/redfish/v1/Systems/1/Storage",
+  "Members": [
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Storage/RAID_Slot4"
+   },
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Storage/Direct_Attached_SATA"
+   }
+  ],
+  "Members@odata.count": 2
+ },
+ "/redfish/v1/Systems/1/Processors": {
+  "Members": [
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Processors/1"
+   }
+  ],
+  "Description": "A collection of Processor resource instances.",
+  "Name": "ProcessorCollection",
+  "@odata.type": "#ProcessorCollection.ProcessorCollection",
+  "@odata.id": "/redfish/v1/Systems/1/Processors",
+  "@odata.context": "/redfish/v1/$metadata#ProcessorCollection.ProcessorCollection",
+  "Oem": {
+   "Lenovo": {
+    "CPUDomainPowerLimit": true,
+    "HistoryCPUMetric": {
+     "@odata.id": "/redfish/v1/Systems/1/Processors/Oem/Lenovo/HistoryCPUMetric"
+    },
+    "CPUDomainPowerLimitCause": [
+     "Thermal",
+     "PSUFailSafe"
+    ]
+   }
+  },
+  "Members@odata.count": 1
+ },
+ "/redfish/v1/Systems/1/Memory/1": {
+  "DeviceLocator": "DIMM 1",
+  "BaseModuleType": "UDIMM",
+  "RankCount": 1,
+  "PartNumber": "HMA82GU7CJR8N-VK",
+  "Description": "This resource is used to represent a memory for a Redfish implementation.",
+  "SubsystemVendorID": "0x0000",
+  "OperatingMemoryModes": [
+   "Volatile"
+  ],
+  "MemorySubsystemControllerProductID": "0x0000",
+  "MemoryDeviceType": "DDR4",
+  "ModuleManufacturerID": "0xad80",
+  "VolatileSizeMiB": 16384,
+  "SecurityCapabilities": {},
+  "CapacityMiB": 16384,
+  "Status": {
+   "Health": "OK",
+   "State": "Enabled"
+  },
+  "FunctionClasses": [
+   "Volatile"
+  ],
+  "SerialNumber": "SERIAL",
+  "Id": "1",
+  "Name": "DIMM 1",
+  "@odata.type": "#Memory.v1_14_0.Memory",
+  "@odata.id": "/redfish/v1/Systems/1/Memory/1",
+  "Location": {
+   "PartLocation": {
+    "LocationType": "Slot",
+    "ServiceLabel": "DIMM 1",
+    "LocationOrdinalValue": 0
+   }
+  },
+  "MemoryMedia": [
+   "DRAM"
+  ],
+  "VolatileRegionSizeLimitMiB": null,
+  "OperatingSpeedMhz": 2666,
+  "ModuleProductID": "0x0000",
+  "MemorySubsystemControllerManufacturerID": "0x0000",
+  "Manufacturer": "SK Hynix",
+  "Oem": {
+   "Lenovo": {
+    "FruPartNumber": "MM",
+    "@odata.type": "#LenovoMemory.v1_0_0.LenovoMemory"
+   }
+  },
+  "MemoryLocation": {
+   "Socket": 1,
+   "MemoryController": 0,
+   "Slot": 1,
+   "Channel": 1
+  },
+  "Regions": [],
+  "DataWidthBits": 64,
+  "SubsystemDeviceID": "0x0000",
+  "AllowedSpeedsMHz": [
+   2666
+  ],
+  "VendorID": "SK Hynix",
+  "Links": {
+   "Chassis": {
+    "@odata.id": "/redfish/v1/Chassis/1"
+   }
+  },
+  "DeviceID": "DIMM_1",
+  "@odata.context": "/redfish/v1/$metadata#Memory.Memory",
+  "BusWidthBits": 72,
+  "MemoryType": "DRAM",
+  "PersistentRegionSizeLimitMiB": null
+ },
+ "/redfish/v1/Systems/1/Memory/2": {
+  "MemoryMedia": [
+   "DRAM"
+  ],
+  "Status": {
+   "Health": "OK",
+   "State": "Enabled"
+  },
+  "RankCount": 1,
+  "PartNumber": "HMA82GU7CJR8N-VK",
+  "Description": "This resource is used to represent a memory for a Redfish implementation.",
+  "SecurityCapabilities": {},
+  "PersistentRegionSizeLimitMiB": null,
+  "@odata.context": "/redfish/v1/$metadata#Memory.Memory",
+  "SubsystemVendorID": "0x0000",
+  "MemorySubsystemControllerProductID": "0x0000",
+  "MemoryDeviceType": "DDR4",
+  "ModuleManufacturerID": "0xad80",
+  "Id": "2",
+  "Name": "DIMM 2",
+  "@odata.type": "#Memory.v1_14_0.Memory",
+  "@odata.id": "/redfish/v1/Systems/1/Memory/2",
+  "SerialNumber": "SERIAL",
+  "Location": {
+   "PartLocation": {
+    "LocationOrdinalValue": 1,
+    "LocationType": "Slot",
+    "ServiceLabel": "DIMM 2"
+   }
+  },
+  "VendorID": "SK Hynix",
+  "ModuleProductID": "0x0000",
+  "OperatingSpeedMhz": 2666,
+  "MemorySubsystemControllerManufacturerID": "0x0000",
+  "Manufacturer": "SK Hynix",
+  "OperatingMemoryModes": [
+   "Volatile"
+  ],
+  "VolatileRegionSizeLimitMiB": null,
+  "Oem": {
+   "Lenovo": {
+    "FruPartNumber": "MM",
+    "@odata.type": "#LenovoMemory.v1_0_0.LenovoMemory"
+   }
+  },
+  "FunctionClasses": [
+   "Volatile"
+  ],
+  "DataWidthBits": 64,
+  "SubsystemDeviceID": "0x0000",
+  "CapacityMiB": 16384,
+  "Links": {
+   "Chassis": {
+    "@odata.id": "/redfish/v1/Chassis/1"
+   }
+  },
+  "AllowedSpeedsMHz": [
+   2666
+  ],
+  "DeviceID": "DIMM_2",
+  "Regions": [],
+  "BusWidthBits": 72,
+  "MemoryType": "DRAM",
+  "VolatileSizeMiB": 16384,
+  "DeviceLocator": "DIMM 2",
+  "MemoryLocation": {
+   "MemoryController": 0,
+   "Slot": 2,
+   "Socket": 1,
+   "Channel": 1
+  },
+  "BaseModuleType": "UDIMM"
+ },
+ "/redfish/v1/Systems/1/Memory/3": {
+  "PartNumber": "HMA82GU7CJR8N-VK",
+  "FunctionClasses": [
+   "Volatile"
+  ],
+  "PersistentRegionSizeLimitMiB": null,
+  "SubsystemVendorID": "0x0000",
+  "Description": "This resource is used to represent a memory for a Redfish implementation.",
+  "MemoryDeviceType": "DDR4",
+  "ModuleManufacturerID": "0xad80",
+  "@odata.context": "/redfish/v1/$metadata#Memory.Memory",
+  "CapacityMiB": 16384,
+  "SerialNumber": "SERIAL",
+  "Id": "3",
+  "Name": "DIMM 3",
+  "@odata.id": "/redfish/v1/Systems/1/Memory/3",
+  "ModuleProductID": "0x0000",
+  "Location": {
+   "PartLocation": {
+    "LocationOrdinalValue": 2,
+    "LocationType": "Slot",
+    "ServiceLabel": "DIMM 3"
+   }
+  },
+  "AllowedSpeedsMHz": [
+   2666
+  ],
+  "MemorySubsystemControllerManufacturerID": "0x0000",
+  "Manufacturer": "SK Hynix",
+  "DataWidthBits": 64,
+  "SubsystemDeviceID": "0x0000",
+  "Status": {
+   "Health": "OK",
+   "State": "Enabled"
+  },
+  "OperatingSpeedMhz": 2666,
+  "VolatileRegionSizeLimitMiB": null,
+  "Oem": {
+   "Lenovo": {
+    "FruPartNumber": "MM",
+    "@odata.type": "#LenovoMemory.v1_0_0.LenovoMemory"
+   }
+  },
+  "DeviceID": "DIMM_3",
+  "BusWidthBits": 72,
+  "MemoryType": "DRAM",
+  "VendorID": "SK Hynix",
+  "DeviceLocator": "DIMM 3",
+  "Links": {
+   "Chassis": {
+    "@odata.id": "/redfish/v1/Chassis/1"
+   }
+  },
+  "BaseModuleType": "UDIMM",
+  "VolatileSizeMiB": 16384,
+  "Regions": [],
+  "SecurityCapabilities": {},
+  "MemoryMedia": [
+   "DRAM"
+  ],
+  "RankCount": 1,
+  "OperatingMemoryModes": [
+   "Volatile"
+  ],
+  "@odata.type": "#Memory.v1_14_0.Memory",
+  "MemoryLocation": {
+   "Slot": 3,
+   "Socket": 1,
+   "Channel": 0,
+   "MemoryController": 0
+  },
+  "MemorySubsystemControllerProductID": "0x0000"
+ },
+ "/redfish/v1/Systems/1/Memory/4": {
+  "MemoryMedia": [
+   "DRAM"
+  ],
+  "CapacityMiB": 16384,
+  "SerialNumber": "SERIAL",
+  "VendorID": "SK Hynix",
+  "Description": "This resource is used to represent a memory for a Redfish implementation.",
+  "VolatileRegionSizeLimitMiB": null,
+  "OperatingSpeedMhz": 2666,
+  "@odata.context": "/redfish/v1/$metadata#Memory.Memory",
+  "MemorySubsystemControllerManufacturerID": "0x0000",
+  "Manufacturer": "SK Hynix",
+  "MemoryLocation": {
+   "Slot": 4,
+   "Socket": 1,
+   "MemoryController": 0,
+   "Channel": 0
+  },
+  "DataWidthBits": 64,
+  "Id": "4",
+  "Name": "DIMM 4",
+  "@odata.id": "/redfish/v1/Systems/1/Memory/4",
+  "Location": {
+   "PartLocation": {
+    "ServiceLabel": "DIMM 4",
+    "LocationOrdinalValue": 3,
+    "LocationType": "Slot"
+   }
+  },
+  "OperatingMemoryModes": [
+   "Volatile"
+  ],
+  "DeviceID": "DIMM_4",
+  "BusWidthBits": 72,
+  "DeviceLocator": "DIMM 4",
+  "BaseModuleType": "UDIMM",
+  "AllowedSpeedsMHz": [
+   2666
+  ],
+  "RankCount": 1,
+  "PartNumber": "HMA82GU7CJR8N-VK",
+  "Oem": {
+   "Lenovo": {
+    "FruPartNumber": "MM",
+    "@odata.type": "#LenovoMemory.v1_0_0.LenovoMemory"
+   }
+  },
+  "PersistentRegionSizeLimitMiB": null,
+  "FunctionClasses": [
+   "Volatile"
+  ],
+  "SubsystemVendorID": "0x0000",
+  "MemorySubsystemControllerProductID": "0x0000",
+  "MemoryType": "DRAM",
+  "Links": {
+   "Chassis": {
+    "@odata.id": "/redfish/v1/Chassis/1"
+   }
+  },
+  "Regions": [],
+  "Status": {
+   "Health": "OK",
+   "State": "Enabled"
+  },
+  "SecurityCapabilities": {},
+  "@odata.type": "#Memory.v1_14_0.Memory",
+  "MemoryDeviceType": "DDR4",
+  "ModuleProductID": "0x0000",
+  "ModuleManufacturerID": "0xad80",
+  "SubsystemDeviceID": "0x0000",
+  "VolatileSizeMiB": 16384
+ },
+ "/redfish/v1/Chassis/1/NetworkAdapters/ob-3": {
+  "Manufacturer": "Broadcom Limited",
+  "PartNumber": "N/A",
+  "SKU": "N/A",
+  "Status": {
+   "Health": "OK",
+   "State": "Enabled"
+  },
+  "SerialNumber": "N/A",
+  "NetworkPorts": {
+   "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/NetworkPorts"
+  },
+  "@odata.context": "/redfish/v1/$metadata#NetworkAdapter.NetworkAdapter",
+  "Oem": {
+   "Lenovo": {
+    "UUID": "11111111-2222-3333-4444-555555555555",
+    "@odata.type": "#LenovoDeviceInfo.v1_0_0.LenovoDeviceInfo"
+   }
+  },
+  "NetworkDeviceFunctions": {
+   "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/NetworkDeviceFunctions"
+  },
+  "Controllers": [
+   {
+    "FirmwarePackageVersion": "230.0.3.1",
+    "Links": {
+     "NetworkDeviceFunctions": [
+      {
+       "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/NetworkDeviceFunctions/1.1"
+      },
+      {
+       "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/NetworkDeviceFunctions/2.1"
+      }
+     ],
+     "NetworkPorts": [
+      {
+       "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/NetworkPorts/1"
+      },
+      {
+       "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/NetworkPorts/2"
+      }
+     ],
+     "Ports": [
+      {
+       "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/Ports/1"
+      },
+      {
+       "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/Ports/2"
+      }
+     ],
+     "PCIeDevices": [
+      {
+       "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/ob_3"
+      }
+     ]
+    },
+    "ControllerCapabilities": {
+     "NetworkPortCount": 2,
+     "NetworkDeviceFunctionCount": 2
+    },
+    "Location": {
+     "InfoFormat": "OnBoard",
+     "PartLocation": {
+      "ServiceLabel": "OnBoard",
+      "LocationType": "Slot",
+      "LocationOrdinalValue": 3
+     },
+     "Info": "OnBoard"
+    }
+   }
+  ],
+  "Id": "ob-3",
+  "Model": "BCM5720",
+  "@odata.type": "#NetworkAdapter.v1_9_0.NetworkAdapter",
+  "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3",
+  "Name": "Broadcom 5720 1GbE RJ45 2-Port PCIe Ethernet LOM (onboard)",
+  "Ports": {
+   "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/Ports"
+  },
+  "Description": "A NetworkAdapter represents the physical network adapter capable of connecting to a computer network."
+ },
+ "/redfish/v1/Systems/1/LogServices/PlatformLog": {
+  "ServiceEnabled": true,
+  "LogEntryType": "Multiple",
+  "Actions": {
+   "Oem": {
+    "#LenovoLogService.GetLogEntriesBySequenceNumber": {
+     "title": "GetLogEntriesBySequenceNumber",
+     "target": "/redfish/v1/Systems/1/LogServices/PlatformLog/Actions/Oem/LenovoLogService.GetLogEntriesBySequenceNumber"
+    }
+   },
+   "#LogService.ClearLog": {
+    "title": "ClearLog",
+    "target": "/redfish/v1/Systems/1/LogServices/PlatformLog/Actions/LogService.ClearLog"
+   }
+  },
+  "OverWritePolicy": "WrapsWhenFull",
+  "DateTime": "2026-12-14T06:06:21+00:00",
+  "@odata.id": "/redfish/v1/Systems/1/LogServices/PlatformLog",
+  "Description": "This resource is used to represent a log service for a Redfish implementation.",
+  "Entries": {
+   "@odata.id": "/redfish/v1/Systems/1/LogServices/PlatformLog/Entries"
+  },
+  "Id": "PlatformLog",
+  "DateTimeLocalOffset": "+00:00",
+  "@odata.type": "#LogService.v1_3_0.LogService",
+  "MaxNumberOfRecords": 1024,
+  "@odata.context": "/redfish/v1/$metadata#LogService.LogService",
+  "Oem": {
+   "Lenovo": {
+    "LastSeqNum": 33,
+    "VMMoveCategory": [
+     {
+      "VMMoveCategoryBit": 0,
+      "VMMoveCategoryType": "VMEFlag",
+      "VMMoveCategoryName": "RAS event VM movement support"
+     }
+    ],
+    "SupportedCategories": 3087007930,
+    "@odata.type": "#LenovoLogService.v1_0_0.LenovoLogServiceProperties",
+    "FirstSeqNum": 1,
+    "DesiredCategories": 2147483684,
+    "HiddenLastSeqNum": 5,
+    "HiddenFirstSeqNum": 1
+   }
+  },
+  "Name": "LogService"
+ },
+ "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/Ports/1": {
+  "LinkNetworkTechnology": "Ethernet",
+  "Ethernet": {
+   "AssociatedMACAddresses": [
+    "REDACTED"
+   ]
+  },
+  "FunctionMaxBandwidth": [
+   {
+    "NetworkDeviceFunction": {
+     "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/NetworkDeviceFunctions/1.1"
+    },
+    "AllocationPercent": 100
+   }
+  ],
+  "Status": {
+   "Health": "OK",
+   "HealthRollup": "OK",
+   "State": "Enabled"
+  },
+  "CurrentSpeedGbps": 1,
+  "Description": "A Network Port represents a discrete physical port capable of connecting to a network.",
+  "LinkStatus": "LinkUp",
+  "Id": "1",
+  "Name": "Phyical Port 1",
+  "@odata.type": "#Port.v1_6_0.Port",
+  "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/Ports/1",
+  "@odata.context": "/redfish/v1/$metadata#Port.Port",
+  "Oem": {
+   "Lenovo": {
+    "PhysicalPortMacAddress": "REDACTED",
+    "@odata.type": "#LenovoPort.v1_0_0.LenovoPort",
+    "PortMaximumMTU": 72000,
+    "PhysicalPortNumber": "1"
+   }
+  },
+  "MaxSpeedGbps": 1
+ },
+ "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/Ports/2": {
+  "FunctionMaxBandwidth": [
+   {
+    "NetworkDeviceFunction": {
+     "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/NetworkDeviceFunctions/2.1"
+    },
+    "AllocationPercent": null
+   }
+  ],
+  "Oem": {
+   "Lenovo": {
+    "PortMaximumMTU": 72000,
+    "PhysicalPortNumber": "2",
+    "PhysicalPortMacAddress": "REDACTED",
+    "@odata.type": "#LenovoPort.v1_0_0.LenovoPort"
+   }
+  },
+  "LinkStatus": "LinkDown",
+  "MaxSpeedGbps": 1,
+  "Status": {
+   "HealthRollup": "OK",
+   "Health": "OK",
+   "State": "Enabled"
+  },
+  "Description": "A Network Port represents a discrete physical port capable of connecting to a network.",
+  "LinkNetworkTechnology": "Ethernet",
+  "Id": "2",
+  "Name": "Phyical Port 2",
+  "@odata.type": "#Port.v1_6_0.Port",
+  "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/Ports/2",
+  "@odata.context": "/redfish/v1/$metadata#Port.Port",
+  "Ethernet": {
+   "AssociatedMACAddresses": [
+    "REDACTED"
+   ]
+  },
+  "CurrentSpeedGbps": null
+ },
+ "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/Ports": {
+  "Description": "A collection of Port resource instances.",
+  "@odata.context": "/redfish/v1/$metadata#PortCollection.PortCollection",
+  "Name": "PortCollection",
+  "@odata.type": "#PortCollection.PortCollection",
+  "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/Ports",
+  "Members": [
+   {
+    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/Ports/1"
+   },
+   {
+    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/ob-3/Ports/2"
+   }
+  ],
+  "Members@odata.count": 2
+ },
+ "/redfish/v1/Systems/1/LogServices/ActiveLog/Entries": {
+  "@odata.context": "/redfish/v1/$metadata#LogEntryCollection.LogEntryCollection",
+  "Members@odata.count": 0,
+  "Name": "LogEntryActiveLogEntryCollection",
+  "@odata.type": "#LogEntryCollection.LogEntryCollection",
+  "@odata.id": "/redfish/v1/Systems/1/LogServices/ActiveLog/Entries",
+  "Members": [],
+  "Description": "A collection of LogEntryActiveLogEntry resource instances."
+ },
+ "/redfish/v1/Systems/1/LogServices/PlatformLog/Entries/33": {
+  "MessageArgs": [
+   "1",
+   "Broadcom 5720 1GbE RJ45 2-Port PCIe Ethernet LOM"
+  ],
+  "Description": "This resource is used to represent a log entry for log services for a Redfish implementation.",
+  "EventGroupId": 0,
+  "EntryType": "Oem",
+  "OemRecordFormat": "Lenovo",
+  "Oem": {
+   "Lenovo": {
+    "TSLVersion": "16",
+    "RelatedEventID": "",
+    "Hidden": false,
+    "EventID": "0x810701272c820000",
+    "EventSequenceNumber": 33,
+    "LenovoMessageID": "DMTF0521",
+    "Serviceable": "Not Serviceable",
+    "CommonEventID": "FQXSPEA2003I",
+    "TotalSequenceNumber": 134,
+    "AffectedIndicatorLEDs": [],
+    "FailingFRU": [
+     {
+      "FRUSerialNumber": "",
+      "FRUNumber": ""
+     }
+    ],
+    "ReportingChain": "XCC",
+    "@odata.type": "#LenovoLogEntry.v1_0_0.PlatformLogEntry",
+    "IsLocalEvent": true,
+    "RawDebugLogURL": "",
+    "EventFlag": 0,
+    "AuxiliaryData": "",
+    "Source": "System",
+    "EventType": 0
+   }
+  },
+  "Created": "2026-12-11T19:48:24.919+00:00",
+  "Severity": "OK",
+  "Message": "Link up is detected on port 1 of the PCIe device Broadcom 5720 1GbE RJ45 2-Port PCIe Ethernet LOM.",
+  "OemLogEntryCode": "DMTF0521",
+  "Links": {
+   "OriginOfCondition": {
+    "@odata.id": "/redfish/v1/Chassis/1/Sensors/189L0"
+   }
+  },
+  "Id": "33",
+  "Name": "LogEntry",
+  "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+  "@odata.id": "/redfish/v1/Systems/1/LogServices/PlatformLog/Entries/33",
+  "EventId": "0x810701272c820000",
+  "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry"
+ },
+ "/redfish/v1/Systems/1/Storage/RAID_Slot4/Drives/Disk.0": {
+  "CapableSpeedGbs": 6,
+  "EncryptionStatus": "Unencrypted",
+  "Status": {
+   "Health": "OK",
+   "State": "Enabled"
+  },
+  "Identifiers": [
+   {
+    "DurableNameFormat": "UUID",
+    "DurableName": null
+   }
+  ],
+  "SerialNumber": "SERIAL",
+  "HotspareType": "None",
+  "Description": "This resource is used to represent a drive for a Redfish implementation.",
+  "Oem": {
+   "Lenovo": {
+    "Temperature": 28,
+    "DriveStatus": "JBOD",
+    "@odata.type": "#LenovoDrive.v1_0_0.LenovoDrive"
+   }
+  },
+  "SKU": "03KH066",
+  "AssetTag": "",
+  "Revision": "MQ31",
+  "PartNumber": "SSS7B07864",
+  "@odata.context": "/redfish/v1/$metadata#Drive.Drive",
+  "BlockSizeBytes": 512,
+  "EncryptionAbility": "SelfEncryptingDrive",
+  "PredictedMediaLifeLeftPercent": 100,
+  "StatusIndicator": "OK",
+  "Model": "MTFDDAK3T8TGA-1BC16A",
+  "Links": {
+   "PCIeFunctions": [
+    {
+     "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/slot_4/PCIeFunctions/slot_4.00"
+    }
+   ],
+   "Chassis": {
+    "@odata.id": "/redfish/v1/Chassis/1"
+   },
+   "Volumes": []
+  },
+  "CapacityBytes": 3840755982336,
+  "FailurePredicted": false,
+  "Protocol": "SATA",
+  "@odata.type": "#Drive.v1_14_0.Drive",
+  "NegotiatedSpeedGbs": 6,
+  "Manufacturer": "Micron",
+  "Name": "3.84TB 6Gbps SATA 2.5 SSD (SED)",
+  "MediaType": "SSD",
+  "@odata.id": "/redfish/v1/Systems/1/Storage/RAID_Slot4/Drives/Disk.0",
+  "RotationSpeedRPM": 0,
+  "PhysicalLocation": {
+   "Info": "Slot 0",
+   "InfoFormat": "Slot Number",
+   "PartLocation": {
+    "LocationOrdinalValue": 0,
+    "ServiceLabel": "Drive 0",
+    "LocationType": "Bay"
+   }
+  },
+  "Id": "Disk.0"
+ },
+ "/redfish/v1/Systems/1/Storage/RAID_Slot4/Drives/Disk.1": {
+  "EncryptionAbility": "SelfEncryptingDrive",
+  "Identifiers": [
+   {
+    "DurableName": null,
+    "DurableNameFormat": "UUID"
+   }
+  ],
+  "PhysicalLocation": {
+   "Info": "Slot 1",
+   "PartLocation": {
+    "LocationOrdinalValue": 1,
+    "ServiceLabel": "Drive 1",
+    "LocationType": "Bay"
+   },
+   "InfoFormat": "Slot Number"
+  },
+  "CapableSpeedGbs": 6,
+  "EncryptionStatus": "Unencrypted",
+  "MediaType": "SSD",
+  "Description": "This resource is used to represent a drive for a Redfish implementation.",
+  "SerialNumber": "SERIAL",
+  "Status": {
+   "Health": "OK",
+   "State": "Enabled"
+  },
+  "SKU": "03KH064",
+  "NegotiatedSpeedGbs": 6,
+  "RotationSpeedRPM": 0,
+  "@odata.context": "/redfish/v1/$metadata#Drive.Drive",
+  "Oem": {
+   "Lenovo": {
+    "DriveStatus": "JBOD",
+    "Temperature": 25,
+    "@odata.type": "#LenovoDrive.v1_0_0.LenovoDrive"
+   }
+  },
+  "PredictedMediaLifeLeftPercent": 100,
+  "StatusIndicator": "OK",
+  "Model": "MTFDDAK960TGA-1BC16A",
+  "Revision": "MQ31",
+  "CapacityBytes": 960197124096,
+  "FailurePredicted": false,
+  "Links": {
+   "PCIeFunctions": [
+    {
+     "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/slot_4/PCIeFunctions/slot_4.00"
+    }
+   ],
+   "Chassis": {
+    "@odata.id": "/redfish/v1/Chassis/1"
+   },
+   "Volumes": []
+  },
+  "Protocol": "SATA",
+  "HotspareType": "None",
+  "Manufacturer": "Micron",
+  "Id": "Disk.1",
+  "Name": "960GB 6Gbps SATA 2.5 SSD (SED)",
+  "@odata.type": "#Drive.v1_14_0.Drive",
+  "@odata.id": "/redfish/v1/Systems/1/Storage/RAID_Slot4/Drives/Disk.1",
+  "PartNumber": "SSS7B07862",
+  "AssetTag": "",
+  "BlockSizeBytes": 512
+ },
+ "/redfish/v1/Systems/1/Storage/RAID_Slot4/Drives/Disk.2": {
+  "Name": "960GB 6Gbps SATA 2.5 SSD (SED)",
+  "Status": {
+   "Health": "OK",
+   "State": "Enabled"
+  },
+  "HotspareType": "None",
+  "SerialNumber": "SERIAL",
+  "PartNumber": "SSS7B07862",
+  "BlockSizeBytes": 512,
+  "Description": "This resource is used to represent a drive for a Redfish implementation.",
+  "EncryptionStatus": "Unencrypted",
+  "NegotiatedSpeedGbs": 6,
+  "CapableSpeedGbs": 6,
+  "PhysicalLocation": {
+   "PartLocation": {
+    "LocationOrdinalValue": 2,
+    "ServiceLabel": "Drive 2",
+    "LocationType": "Bay"
+   },
+   "Info": "Slot 2",
+   "InfoFormat": "Slot Number"
+  },
+  "SKU": "03KH064",
+  "PredictedMediaLifeLeftPercent": 100,
+  "Oem": {
+   "Lenovo": {
+    "DriveStatus": "JBOD",
+    "Temperature": 25,
+    "@odata.type": "#LenovoDrive.v1_0_0.LenovoDrive"
+   }
+  },
+  "Model": "MTFDDAK960TGA-1BC16A",
+  "StatusIndicator": "OK",
+  "CapacityBytes": 960197124096,
+  "FailurePredicted": false,
+  "Revision": "MQ31",
+  "Protocol": "SATA",
+  "Links": {
+   "PCIeFunctions": [
+    {
+     "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/slot_4/PCIeFunctions/slot_4.00"
+    }
+   ],
+   "Chassis": {
+    "@odata.id": "/redfish/v1/Chassis/1"
+   },
+   "Volumes": []
+  },
+  "Manufacturer": "Micron",
+  "@odata.context": "/redfish/v1/$metadata#Drive.Drive",
+  "MediaType": "SSD",
+  "Id": "Disk.2",
+  "RotationSpeedRPM": 0,
+  "@odata.type": "#Drive.v1_14_0.Drive",
+  "@odata.id": "/redfish/v1/Systems/1/Storage/RAID_Slot4/Drives/Disk.2",
+  "EncryptionAbility": "SelfEncryptingDrive",
+  "AssetTag": "",
+  "Identifiers": [
+   {
+    "DurableNameFormat": "UUID",
+    "DurableName": null
+   }
+  ]
+ },
+ "/redfish/v1/Systems/1/Storage/RAID_Slot4/Drives/Disk.3": {
+  "CapableSpeedGbs": 6,
+  "PartNumber": "SSS7A43186",
+  "MediaType": "SSD",
+  "PredictedMediaLifeLeftPercent": 99,
+  "StatusIndicator": "OK",
+  "Model": "SSDSC2KB960GZL",
+  "HotspareType": "None",
+  "PhysicalLocation": {
+   "Info": "Slot 3",
+   "InfoFormat": "Slot Number",
+   "PartLocation": {
+    "LocationType": "Bay",
+    "LocationOrdinalValue": 3,
+    "ServiceLabel": "Drive 3"
+   }
+  },
+  "Manufacturer": "Intel",
+  "Revision": "7CV1LR14",
+  "SerialNumber": "SERIAL",
+  "Links": {
+   "PCIeFunctions": [
+    {
+     "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/slot_4/PCIeFunctions/slot_4.00"
+    }
+   ],
+   "Chassis": {
+    "@odata.id": "/redfish/v1/Chassis/1"
+   },
+   "Volumes": []
+  },
+  "AssetTag": "",
+  "@odata.context": "/redfish/v1/$metadata#Drive.Drive",
+  "Oem": {
+   "Lenovo": {
+    "DriveStatus": "JBOD",
+    "Temperature": 27,
+    "@odata.type": "#LenovoDrive.v1_0_0.LenovoDrive"
+   }
+  },
+  "SKU": "02JG559",
+  "Description": "This resource is used to represent a drive for a Redfish implementation.",
+  "Protocol": "SATA",
+  "NegotiatedSpeedGbs": 6,
+  "EncryptionAbility": "None",
+  "BlockSizeBytes": 512,
+  "CapacityBytes": 960197124096,
+  "FailurePredicted": false,
+  "Identifiers": [
+   {
+    "DurableName": null,
+    "DurableNameFormat": "UUID"
+   }
+  ],
+  "Id": "Disk.3",
+  "Name": "960GB 6Gbps SATA 2.5 SSD",
+  "@odata.type": "#Drive.v1_14_0.Drive",
+  "@odata.id": "/redfish/v1/Systems/1/Storage/RAID_Slot4/Drives/Disk.3",
+  "EncryptionStatus": "Unencrypted",
+  "RotationSpeedRPM": 0,
+  "Status": {
+   "Health": "OK",
+   "State": "Enabled"
+  }
+ },
+ "/redfish/v1/Systems/1/Storage/RAID_Slot4": {
+  "Volumes": {
+   "@odata.id": "/redfish/v1/Systems/1/Storage/RAID_Slot4/Volumes"
+  },
+  "StorageControllers@odata.count": 1,
+  "Drives": [
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Storage/RAID_Slot4/Drives/Disk.0"
+   },
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Storage/RAID_Slot4/Drives/Disk.1"
+   },
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Storage/RAID_Slot4/Drives/Disk.2"
+   },
+   {
+    "@odata.id": "/redfish/v1/Systems/1/Storage/RAID_Slot4/Drives/Disk.3"
+   }
+  ],
+  "Links": {
+   "Enclosures": [
+    {
+     "@odata.id": "/redfish/v1/Chassis/1"
+    }
+   ],
+   "Enclosures@odata.count": 1
+  },
+  "Status": {
+   "HealthRollup": "OK",
+   "Health": "OK",
+   "State": "Enabled"
+  },
+  "Description": "This resource is used to represent a storage for a Redfish implementation.",
+  "@odata.context": "/redfish/v1/$metadata#Storage.Storage",
+  "Id": "RAID_Slot4",
+  "Name": "RAID Storage",
+  "@odata.type": "#Storage.v1_12_0.Storage",
+  "@odata.id": "/redfish/v1/Systems/1/Storage/RAID_Slot4",
+  "Drives@odata.count": 4,
+  "StoragePools": {
+   "@odata.id": "/redfish/v1/Systems/1/Storage/RAID_Slot4/StoragePools"
+  },
+  "StorageControllers": [
+   {
+    "Identifiers": [
+     {
+      "DurableName": "11111111-2222-3333-4444-555555555555",
+      "DurableNameFormat": "UUID"
+     }
+    ],
+    "SupportedControllerProtocols": [
+     "PCIe"
+    ],
+    "CacheSummary": {
+     "TotalCacheSizeMiB": 128,
+     "PersistentCacheSizeMiB": 0,
+     "Status": {
+      "Health": "Warning",
+      "State": "Enabled"
+     }
+    },
+    "Model": "5350-8i",
+    "FirmwareVersion": "7.60",
+    "Oem": {
+     "Lenovo": {
+      "SupportedRaidLevels": "0/1/5/10",
+      "MinStripeSizeBytes": 65536,
+      "MaxStripeSizeBytes": 1048576,
+      "Mode": "RAID/JBOD",
+      "@odata.type": "#LenovoStorage.v1_0_0.LenovoStorageController"
+     }
+    },
+    "SerialNumber": "SERIAL",
+    "SupportedRAIDTypes": [
+     "RAID0",
+     "RAID1",
+     "RAID5",
+     "RAID10"
+    ],
+    "AssetTag": "",
+    "Manufacturer": "Lenovo",
+    "MemberId": "0",
+    "Status": {
+     "Health": "OK",
+     "State": "Enabled"
+    },
+    "Name": "ThinkSystem RAID 5350-8i PCIe 12Gb Adapter",
+    "SKU": "03GX082",
+    "@odata.id": "/redfish/v1/Systems/1/Storage/RAID_Slot4#/StorageControllers/0",
+    "Location": {
+     "Info": "Slot 4",
+     "PartLocation": {
+      "LocationOrdinalValue": 4,
+      "ServiceLabel": "PCI 4",
+      "LocationType": "Slot"
+     }
+    },
+    "PartNumber": "SR17A85787",
+    "SupportedDeviceProtocols": [
+     "SATA",
+     "SAS"
+    ]
+   }
+  ]
+ }
+}

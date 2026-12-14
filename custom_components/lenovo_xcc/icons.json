@@ -1,0 +1,80 @@
+{
+  "entity": {
+    "sensor": {
+      "system_status": {
+        "default": "mdi:server"
+      },
+      "reboots": {
+        "default": "mdi:restart"
+      },
+      "active_events": {
+        "default": "mdi:alert-circle-outline"
+      },
+      "last_event": {
+        "default": "mdi:text-box-outline"
+      },
+      "fan": {
+        "default": "mdi:fan"
+      },
+      "throttle_distance": {
+        "default": "mdi:thermometer-chevron-up"
+      },
+      "psu_efficiency": {
+        "default": "mdi:leaf"
+      },
+      "drive_life": {
+        "default": "mdi:harddisk"
+      },
+      "firmware_xcc": {
+        "default": "mdi:chip"
+      },
+      "firmware_uefi": {
+        "default": "mdi:chip"
+      },
+      "firmware_lxpm": {
+        "default": "mdi:chip"
+      },
+      "password_expires": {
+        "default": "mdi:key-alert"
+      }
+    },
+    "button": {
+      "force_off": {
+        "default": "mdi:power-off"
+      },
+      "force_restart": {
+        "default": "mdi:restart-alert"
+      },
+      "nmi": {
+        "default": "mdi:alert-octagon-outline"
+      },
+      "ac_power_cycle": {
+        "default": "mdi:power-cycle"
+      },
+      "restart_controller": {
+        "default": "mdi:restart"
+      }
+    },
+    "select": {
+      "identify_led": {
+        "default": "mdi:led-on"
+      },
+      "next_boot": {
+        "default": "mdi:harddisk"
+      }
+    },
+    "event": {
+      "log": {
+        "default": "mdi:text-box-plus-outline"
+      }
+    },
+    "switch": {
+      "power": {
+        "default": "mdi:server",
+        "state": {
+          "off": "mdi:server-off"
+        }
+      }
+    }
+  }
+}

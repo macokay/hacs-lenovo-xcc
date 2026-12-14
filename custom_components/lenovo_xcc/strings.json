@@ -1,0 +1,241 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to the XCC",
+        "description": "Use an account with the Operator role. Read-only accounts cannot control the server.",
+        "data": {
+          "host": "IP address or hostname",
+          "username": "Username",
+          "password": "Password",
+          "verify_ssl": "Verify SSL certificate",
+          "language": "Language of entity names"
+        },
+        "data_description": {
+          "verify_ssl": "Leave off if the XCC uses its own self-signed certificate."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Log in again",
+        "description": "The XCC no longer accepts the login. The password may have expired.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "reconfigure": {
+        "title": "Change the connection",
+        "description": "Leave the password empty to keep the current one.",
+        "data": {
+          "host": "IP address or hostname",
+          "username": "Username",
+          "password": "Password",
+          "verify_ssl": "Verify SSL certificate",
+          "language": "Language of entity names"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the XCC.",
+      "invalid_auth": "The username or password is wrong, or the account is locked.",
+      "password_change_required": "The account must change its password first. Log in to the XCC web page once and choose a new one."
+    },
+    "abort": {
+      "already_configured": "This server is already set up.",
+      "reauth_successful": "The login was updated.",
+      "reconfigure_successful": "The connection was updated.",
+      "unique_id_mismatch": "This is a different server."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "data": {
+          "scan_interval": "Update interval"
+        },
+        "data_description": {
+          "scan_interval": "How often power, temperatures and events are read. Drives and memory are read every 15 minutes."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "power": {
+        "name": "Power"
+      },
+      "cpu_power": {
+        "name": "CPU power"
+      },
+      "memory_power": {
+        "name": "Memory power"
+      },
+      "energy": {
+        "name": "Energy"
+      },
+      "system_status": {
+        "name": "System status"
+      },
+      "power_on_hours": {
+        "name": "Power-on time"
+      },
+      "reboots": {
+        "name": "Restarts"
+      },
+      "active_events": {
+        "name": "Active events"
+      },
+      "last_event": {
+        "name": "Last event"
+      },
+      "firmware_xcc": {
+        "name": "XCC firmware"
+      },
+      "firmware_uefi": {
+        "name": "UEFI firmware"
+      },
+      "firmware_lxpm": {
+        "name": "LXPM firmware"
+      },
+      "password_expires": {
+        "name": "XCC password expires"
+      },
+      "temperature": {
+        "name": "{part} temperature"
+      },
+      "ambient_temperature": {
+        "name": "Intake air temperature"
+      },
+      "cpu_temperature": {
+        "name": "CPU {part} temperature"
+      },
+      "drive_temperature": {
+        "name": "Drive {part} temperature"
+      },
+      "throttle_distance": {
+        "name": "CPU {part} distance to throttling"
+      },
+      "fan": {
+        "name": "Fan {part} speed"
+      },
+      "voltage": {
+        "name": "System board {part} voltage"
+      },
+      "battery_voltage": {
+        "name": "CMOS battery voltage"
+      },
+      "psu_input_power": {
+        "name": "Power supply {part} input power"
+      },
+      "psu_output_power": {
+        "name": "Power supply {part} output power"
+      },
+      "psu_input_voltage": {
+        "name": "Power supply {part} input voltage"
+      },
+      "psu_efficiency": {
+        "name": "Power supply {part} efficiency"
+      },
+      "drive_life": {
+        "name": "Drive {part} life left"
+      },
+      "port_speed": {
+        "name": "Network port {part} speed"
+      }
+    },
+    "binary_sensor": {
+      "running": {
+        "name": "Server"
+      },
+      "problem": {
+        "name": "Hardware"
+      },
+      "psu_redundancy": {
+        "name": "Power supply redundancy"
+      },
+      "psu": {
+        "name": "Power supply {part}"
+      },
+      "fan": {
+        "name": "Fan {part}"
+      },
+      "drive": {
+        "name": "Drive {part}"
+      },
+      "memory": {
+        "name": "Memory module {part}"
+      },
+      "processors": {
+        "name": "CPU {part}"
+      },
+      "storage": {
+        "name": "Storage controller {part}"
+      },
+      "port_link": {
+        "name": "Network port {part}"
+      }
+    },
+    "button": {
+      "restart": {
+        "name": "Restart"
+      },
+      "force_off": {
+        "name": "Force power off"
+      },
+      "force_restart": {
+        "name": "Force restart"
+      },
+      "nmi": {
+        "name": "Send NMI"
+      },
+      "ac_power_cycle": {
+        "name": "AC power cycle"
+      },
+      "restart_controller": {
+        "name": "Restart XCC"
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "Power"
+      }
+    },
+    "select": {
+      "identify_led": {
+        "name": "Identify light",
+        "state": {
+          "off": "Off",
+          "on": "On",
+          "blinking": "Blinking"
+        }
+      },
+      "next_boot": {
+        "name": "Next boot",
+        "state": {
+          "normal": "Normal",
+          "network": "Network (PXE)",
+          "cd": "CD/DVD",
+          "usb": "USB",
+          "disk": "Disk",
+          "uefi_setup": "UEFI setup",
+          "diagnostics": "Diagnostics"
+        }
+      }
+    },
+    "event": {
+      "log": {
+        "name": "Event log",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "info": "Info",
+              "warning": "Warning",
+              "critical": "Critical"
+            }
+          }
+        }
+      }
+    }
+  }
+}
