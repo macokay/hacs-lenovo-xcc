@@ -2,7 +2,11 @@
 
 ## Reporting a vulnerability
 
-Please report privately: [open a private advisory](https://github.com/macokay/hacs-lenovo-xcc/security/advisories/new). Do not open a public issue. Expect a first answer within a few days.
+Please report privately: [open a private advisory](https://github.com/macokay/hacs-lenovo-xcc/security/advisories/new). Do not open a public issue.
+
+- Expect a first answer within 7 days.
+- A confirmed vulnerability is fixed in a new release as soon as possible, normally within 30 days.
+- Please keep the vulnerability private until the fix is released, or for 90 days at most. The disclosure is then published as a GitHub security advisory, with credit to you if you want it.
 
 ## Supported versions
 
