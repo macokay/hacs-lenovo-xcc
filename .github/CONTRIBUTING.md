@@ -15,12 +15,16 @@ Thanks for helping. This integration can turn a server off, so changes are made 
 3. Run the checks with Python 3.14:
    ```
    python3 -m venv .venv
-   .venv/bin/pip install --require-hashes -r requirements-dev.txt
+   .venv/bin/pip install --no-deps --require-hashes -r requirements-dev.txt
    .venv/bin/ruff check .
    .venv/bin/ruff format --check .
    .venv/bin/python -m pytest
    ```
-   `requirements-dev.in` holds the direct dependencies. After changing it, regenerate the lock file with `pip-compile --generate-hashes --strip-extras -o requirements-dev.txt requirements-dev.in`.
+   `requirements-dev.in` holds the direct dependencies. After changing it, regenerate the lock file:
+   ```
+   uv pip compile --universal --generate-hashes --strip-extras --python-version 3.14.2 --override requirements-overrides.txt requirements-dev.in -o requirements-dev.txt
+   ```
+   `requirements-overrides.txt` holds security fixes that Home Assistant has not pinned yet, which is why the install uses `--no-deps`.
 4. Update `docs/CHANGELOG.md`.
 5. Open a pull request. Squash merge is used. Keep one logical change per pull request.
 

@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hacs/integration"><img src="https://img.shields.io/badge/HACS-Custom-orange.svg" alt="HACS Custom" /></a>
+  <a href="https://www.home-assistant.io/integrations/marketplace/"><img src="https://img.shields.io/badge/Marketplace-Custom-41BDF5.svg" alt="Home Assistant Marketplace: custom repository" /></a>
   <a href="https://github.com/macokay/hacs-lenovo-xcc/releases"><img src="https://img.shields.io/github/v/release/macokay/hacs-lenovo-xcc" alt="GitHub release" /></a>
   <a href="https://github.com/macokay/hacs-lenovo-xcc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License" /></a>
 </p>
@@ -38,20 +38,21 @@
 
 | Requirement | Version / Details |
 |---|---|
-| Home Assistant | 2025.8 or newer |
+| Home Assistant | 2026.11 or newer, where the built-in Marketplace replaced HACS |
 | Server | Lenovo ThinkSystem with an XCC. Tested on ThinkSystem ST250 V2, XCC firmware 5.11 |
 | XCC account | Role **Operator**. A **ReadOnly** account gives sensors, but no control |
 
 ---
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
-### Automatic — via HACS
+### Automatic — via the Marketplace
 
-1. Open **HACS** in Home Assistant.
-2. Go to **Integrations** → three-dot menu (⋮) → **Custom repositories**.
-3. Add `https://github.com/macokay/hacs-lenovo-xcc` as **Integration**.
-4. Search for **Lenovo XClarity Controller** and click **Download**.
+1. In Home Assistant, go to **Settings → Marketplace**.
+2. Select **Add from link** in the upper right corner.
+3. Enter `https://github.com/macokay/hacs-lenovo-xcc` and select **Add**. Home Assistant asks you to connect a GitHub account the first time.
+4. Open **Lenovo XClarity Controller** in the list and select **Install**.
 5. Restart Home Assistant.
 
 ### Manual
@@ -61,6 +62,7 @@
 3. Restart Home Assistant.
 
 ---
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
@@ -83,16 +85,69 @@ The address, login and language can be changed later under **⋮ → Reconfigure
 
 ### Entities
 
-Only the most important entities are enabled at first. Turn on the others under **Settings → Devices & Services → Entities**.
+Only the most important entities are enabled at first. Turn on the others under **Settings → Devices & services → Entities**. `N` is a number, so there is one entity for each part in your server.
 
-| Type | Enabled by default | Disabled by default |
+**Sensors**
+
+| Entity | Unit | Enabled | Description |
+|---|---|---|---|
+| Power | W | Yes | Power use of the whole server |
+| Energy | kWh | Yes | Energy total, for the Energy dashboard |
+| CPU N temperature | °C | Yes | Processor temperature |
+| Active events | | Yes | Number of open faults on the XCC, with the messages as an attribute |
+| Power-on time | h | Yes | Hours the server has been on |
+| XCC password expires | | Yes | When the password of the XCC account expires |
+| CPU power | W | | Power use of the processor |
+| Memory power | W | | Power use of the memory |
+| Intake air temperature | °C | | Air going into the server, with the warning limits as attributes |
+| *Part* temperature | °C | | Other temperatures that the server reports |
+| CPU N distance to throttling | °C | | Degrees below the point where the CPU slows down, as a negative number |
+| Fan N speed | rpm | | Fan speed |
+| System board 3.3V, 5V and 12V voltage | V | | Voltages on the system board |
+| CMOS battery voltage | V | | The battery on the system board |
+| Power supply N input power | W | | Power drawn from the outlet |
+| Power supply N output power | W | | Power delivered to the server |
+| Power supply N input voltage | V | | Mains voltage |
+| Power supply N efficiency | % | | Output compared with input |
+| Drive N temperature | °C | | Only drives whose storage controller reports it |
+| Drive N life left | % | | Remaining SSD life, when the storage controller reports it |
+| Network port N speed | Gbit/s | | Link speed, 0 without a cable |
+| Last event | | | Newest message in the XCC event log |
+| System status | | | How far the server is in its start-up |
+| Restarts | | | Number of server restarts |
+| XCC firmware | | | Version, with the release date as an attribute |
+| UEFI firmware | | | Version, with the release date as an attribute |
+| LXPM firmware | | | Version, with the release date as an attribute |
+
+**Binary sensors**
+
+| Entity | Enabled | Description |
 |---|---|---|
-| Sensor | Power, energy, CPU temperature, active events, power-on time, XCC password expiry | CPU and memory power, other temperatures, fans, voltages, power supply readings, drive temperature and life left, network speed, last event, system status, restarts, firmware versions |
-| Binary sensor | Server running, hardware problem | Power supply redundancy, one problem sensor per part, network link |
-| Event | Event log (`info`, `warning`, `critical`) with message, code and time | |
-| Switch | Power | |
-| Button | Restart, restart XCC | Force power off, force restart, send NMI, AC power cycle |
-| Select | Identify light, next boot | |
+| Server | Yes | On while the server is running |
+| Hardware | Yes | On when any part has a problem, with the parts in the `failed_parts` attribute |
+| Power supply redundancy | | On when the server has lost its spare power supply |
+| Power supply N | | Problem with this power supply |
+| Fan N | | Problem with this fan |
+| Drive N | | Problem, or a predicted failure. Model, serial number, firmware and size are attributes |
+| Memory module N | | Problem with this memory module |
+| CPU N | | Problem with this processor |
+| Storage controller *name* | | Problem with this controller |
+| Network port N | | On when a cable is connected |
+
+**Controls and events**
+
+| Entity | Type | Enabled | Description |
+|---|---|---|---|
+| Power | Switch | Yes | Turns the server on, or shuts it down cleanly |
+| Restart | Button | Yes | Restarts the server cleanly |
+| Restart XCC | Button | Yes | Restarts only the XCC. The server keeps running |
+| Identify light | Select | Yes | The blue light that helps you find the server: off, on or blinking |
+| Next boot | Select | Yes | What the server starts from next time only |
+| Event log | Event | Yes | Fires for each new log entry: `info`, `warning` or `critical`, with message, code and time |
+| Force power off | Button | | Cuts the server off at once |
+| Force restart | Button | | Restarts at once |
+| Send NMI | Button | | Makes the operating system write a crash dump |
+| AC power cycle | Button | | Cuts and restores all power inside the server |
 
 Turning the power switch off, and the **Restart** button, ask the operating system to stop cleanly. The disabled buttons act at once and can lose data.
 
@@ -102,7 +157,7 @@ The language of the entity names, Danish or English, is chosen during setup and 
 
 ## Updating
 
-**Via HACS:** HACS will notify you when an update is available. Click **Update** on the integration card.
+**Via the Marketplace:** New versions appear under **Settings → Updates**. Restart Home Assistant after the update.
 
 **Manual:** Replace the `custom_components/lenovo_xcc` folder with the new version and restart Home Assistant.
 
@@ -123,7 +178,7 @@ The language of the entity names, Danish or English, is chosen during setup and 
 
 Uses the [Redfish REST API](https://pubs.lenovo.com/xcc-restapi/) of the XClarity Controller. Not affiliated with Lenovo.
 
-More: [CHANGELOG](docs/CHANGELOG.md), [contributing](.github/CONTRIBUTING.md), [security](.github/SECURITY.md).
+More: [field report](docs/field-report.md), [CHANGELOG](docs/CHANGELOG.md), [contributing](.github/CONTRIBUTING.md), [security](.github/SECURITY.md).
 
 ---
 
