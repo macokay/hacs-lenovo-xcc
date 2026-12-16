@@ -1,6 +1,7 @@
 name: Bug report
 description: Something does not work or shows a wrong value
 labels: [bug]
+assignees: [macokay]
 body:
   - type: markdown
     attributes:
