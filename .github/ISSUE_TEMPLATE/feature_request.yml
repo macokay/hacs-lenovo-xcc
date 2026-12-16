@@ -1,6 +1,7 @@
 name: Feature request
 description: Suggest a new sensor, setting or improvement
 labels: [enhancement]
+assignees: [macokay]
 body:
   - type: textarea
     id: problem

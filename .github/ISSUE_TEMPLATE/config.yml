@@ -3,6 +3,3 @@ contact_links:
   - name: Questions and ideas
     url: https://github.com/macokay/hacs-lenovo-xcc/discussions
     about: Ask how to set things up or share what works on your server.
-  - name: Security vulnerability
-    url: https://github.com/macokay/hacs-lenovo-xcc/security/advisories/new
-    about: Report privately. Do not open a public issue.
